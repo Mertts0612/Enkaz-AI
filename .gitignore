@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.idea/
+data/enkaz_ai.db
+data/oncelik_listesi.csv
+data/yardim_haritasi.html

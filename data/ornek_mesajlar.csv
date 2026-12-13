@@ -1,0 +1,501 @@
+id,metin,yardim_talebi,ihtiyac_turu,konum,kisi_sayisi,aciliyet
+1,"Nurhak bölgesinde enkazdan 3 kişi kurtarıldı, emeği geçen herkese teşekkür ederiz",0,[],,,1
+2,Saraykent mh. Arsuz/Hatay 4 yaralı var ambulans gerekiyor acil,1,"[""sağlık""]","Saraykent Mahallesi, Arsuz, Hatay",4,4
+3,Adıyaman Besni Yavuz Selim mh. 8 kişiyiz içme suyu kalmadı yardım ulaşabilecek olan Zeynep Çelik 0554 934 63 46 !!!,1,"[""gıda-su""]","Yavuz Selim Mahallesi, Besni, Adıyaman",8,3
+4,Erzin beş aile açıkta kaldı çadır lazım,1,"[""barınma""]","Erzin, Hatay",5,2
+5,Payas Yenişehir mah. 6 kişiyiz içme suyu kalmadı yardım 🙏,1,"[""gıda-su""]","Yenişehir Mahallesi, Payas, Hatay",6,3
+6,Şazibey Mah. Şahinbey/Gaziantep 8 kişi yaralı doktor ve ilaç lazım,1,"[""sağlık""]","Şazibey Mahallesi, Şahinbey, Gaziantep",8,4
+7,"Osmaniye halkına geçmiş olsun, yaralılara acil şifalar",0,[],,,1
+8,Gaziantep için battaniye toplama merkezi belediye binasında,0,[],,,1
+9,"Lütfen ulaşın Yavuz Selim mah. Türkoğlu/Kahramanmaraş 8 kişi mahsur kaldı, vinç lazım https://t.co/x1y2z3",1,"[""arama-kurtarma""]","Yavuz Selim Mahallesi, Türkoğlu, Kahramanmaraş",8,5
+10,Türkoğlu insülin ihtiyacı var 10 kişi şeker hastası acil,1,"[""sağlık""]","Türkoğlu, Kahramanmaraş",10,4
+11,Hatay Hassa Şazibey mh. beş kişi açıkta kaldı çadır ve su lazım,1,"[""gıda-su"", ""barınma""]","Şazibey Mahallesi, Hassa, Hatay",5,3
+12,Hatay için battaniye toplama merkezi belediye binasında 😢🙏,0,[],,,1
+13,Lütfen paylaşın: Kahramanmaraş Pazarcık Cumhuriyet Mah. binada 6 kişi göçük altında kaldı kurtarma ekibi lazım #deprem,1,"[""arama-kurtarma""]","Cumhuriyet Mahallesi, Pazarcık, Kahramanmaraş",6,5
+14,"Lütfen ulaşın Gaziantep Şahinbey 7 kişi mahsur kaldı, vinç lazım",1,"[""arama-kurtarma""]","Şahinbey, Gaziantep",7,5
+15,Hatay Arsuz Fatih mah. 5 kişi açıkta kaldı çadır ve su lazım 😢🙏,1,"[""gıda-su"", ""barınma""]","Fatih Mahallesi, Arsuz, Hatay",5,3
+16,Lütfen paylaşın: Hatay Altınözü Odabaşı mah. 7 kişi enkaz altında iş makinesi gerekiyor lütfen yardım,1,"[""arama-kurtarma""]","Odabaşı Mahallesi, Altınözü, Hatay",7,5
+17,Hatay Dörtyol Esentepe Mahallesi iki aileye ısıtıcı ve battaniye lazım !!!,1,"[""barınma""]","Esentepe Mahallesi, Dörtyol, Hatay",2,2
+18,Hassa'da üç kişi enkaz altında yaralılar var ambulans lazım,1,"[""arama-kurtarma"", ""sağlık""]","Hassa, Hatay",3,5
+19,Kahramanmaraş Onikişubat Akevler Mahallesi 10 kişi enkaz altında iş makinesi gerekiyor lütfen yardım ulaşabilecek olan Zeynep Çelik 0541 858 84 49 https://t.co/x1y2z3,1,"[""arama-kurtarma""]","Akevler Mahallesi, Onikişubat, Kahramanmaraş",10,5
+20,Belen'de 4 aile açıkta kaldı çadır lazım 😢🙏,1,"[""barınma""]","Belen, Hatay",4,2
+21,Adıyaman için battaniye toplama merkezi belediye binasında #AfetBölgesi #deprem,0,[],,,1
+22,Kahramanmaraş için dualarımız sizinle,0,[],,,1
+23,"Tüm deprem bölgesine geçmiş olsun, Allah yardımcımız olsun https://t.co/x1y2z3",0,[],,,1
+24,"Afşin ilçesine çadırlar ulaştırıldı, teşekkürler",0,[],,,1
+25,Akevler mah. Gölbaşı/Adıyaman 6 kişi enkaz altında iş makinesi gerekiyor lütfen yardım 🙏,1,"[""arama-kurtarma""]","Akevler Mahallesi, Gölbaşı, Adıyaman",6,5
+26,Kahramanmaraş bölgesine 5 tır su ve gıda yola çıktı,0,[],,,1
+27,Battalgazi 7 aileye ısıtıcı ve battaniye lazım,1,"[""barınma""]","Battalgazi, Malatya",7,2
+28,Kahramanmaraş bölgesine 5 tır su ve gıda yola çıktı #deprem,0,[],,,1
+29,"Gönüllü olarak Adıyaman bölgesine gidiyoruz, haber vereceğiz",0,[],,,1
+30,Hatay Antakya Şazibey mah. üç kişi enkaz altında iş makinesi gerekiyor lütfen yardım 😢🙏,1,"[""arama-kurtarma""]","Şazibey Mahallesi, Antakya, Hatay",3,5
+31,Adıyaman Kahta Cumhuriyet Mahallesi 4 aileye ısıtıcı ve battaniye lazım #AfetBölgesi #deprem,1,"[""barınma""]","Cumhuriyet Mahallesi, Kahta, Adıyaman",4,2
+32,"Erzin'de 12 kişi enkaz altında, su lazım 🙏",1,"[""arama-kurtarma"", ""gıda-su""]","Erzin, Hatay",12,5
+33,"Tüm deprem bölgesine geçmiş olsun, Allah yardımcımız olsun #deprem",0,[],,,1
+34,İskenderun'de 12 yaralı var ambulans gerekiyor acil ulaşabilecek olan Elif Aydın 0542 441 80 43 #deprem,1,"[""sağlık""]","İskenderun, Hatay",12,4
+35,"Kahramanmaraş halkına geçmiş olsun, yaralılara acil şifalar 🙏",0,[],,,1
+36,"Hatay Yayladağı Odabaşı Mah. 8 yaralı var, çadır ve ilaç gerekiyor https://t.co/x1y2z3",1,"[""sağlık"", ""barınma""]","Odabaşı Mahallesi, Yayladağı, Hatay",8,4
+37,AFAD açıklama yaptı: Hatay merkezli 7.7 büyüklüğünde deprem #deprem,0,[],,,1
+38,Hatay Yayladağı Fatih mh. 5 kişi açıkta kaldı çadır ve su lazım https://t.co/x1y2z3,1,"[""gıda-su"", ""barınma""]","Fatih Mahallesi, Yayladağı, Hatay",5,3
+39,"Gönüllü olarak Hatay bölgesine gidiyoruz, haber vereceğiz",0,[],,,1
+40,Şazibey Mahallesi Hassa/Hatay 6 kişi var su ve gıda lazım !!!,1,"[""gıda-su""]","Şazibey Mahallesi, Hassa, Hatay",6,3
+41,Kızılay Hatay bölgesine sahra hastanesi kurdu #deprem,0,[],,,1
+42,"Çadır kampanyamıza bağış yapabilirsiniz, link profilde 😢🙏",0,[],,,1
+43,Düziçi İstiklal Mahallesi binada 4 kişi göçük altında kaldı kurtarma ekibi lazım 😢🙏,1,"[""arama-kurtarma""]","İstiklal Mahallesi, Düziçi, Osmaniye",4,5
+44,Haraparası mh. Defne/Hatay 3 kişi soğuktan donuyor battaniye ve çadır gerekli 😢🙏,1,"[""barınma""]","Haraparası Mahallesi, Defne, Hatay",3,2
+45,Dörtyol 4 kişi soğuktan donuyor battaniye ve çadır gerekli 😢🙏,1,"[""barınma""]","Dörtyol, Hatay",4,2
+46,"Çadır kampanyamıza bağış yapabilirsiniz, link profilde",0,[],,,1
+47,Kahramanmaraş için battaniye toplama merkezi belediye binasında,0,[],,,1
+48,Gaziantep Nurdağı beş kişi var su ve gıda lazım #deprem,1,"[""gıda-su""]","Nurdağı, Gaziantep",5,3
+49,AFAD açıklama yaptı: Hatay merkezli 7.7 büyüklüğünde deprem,0,[],,,1
+50,AFAD açıklama yaptı: Hatay merkezli 7.7 büyüklüğünde deprem #deprem,0,[],,,1
+51,"Reyhanlı ilçesine çadırlar ulaştırıldı, teşekkürler #deprem",0,[],,,1
+52,Duyalım! Hatay Hassa Şazibey Mah. 6 kişi var su ve gıda lazım,1,"[""gıda-su""]","Şazibey Mahallesi, Hassa, Hatay",6,3
+53,"Çadır kampanyamıza bağış yapabilirsiniz, link profilde",0,[],,,1
+54,"Armutlu Mah. Arsuz/Hatay 3 kişi enkaz altında, su lazım !!!",1,"[""arama-kurtarma"", ""gıda-su""]","Armutlu Mahallesi, Arsuz, Hatay",3,5
+55,"Malatya Battalgazi Yenişehir mh. 3 yaralı var, çadır ve ilaç gerekiyor",1,"[""sağlık"", ""barınma""]","Yenişehir Mahallesi, Battalgazi, Malatya",3,4
+56,"Gönüllü olarak Kahramanmaraş bölgesine gidiyoruz, haber vereceğiz #deprem",0,[],,,1
+57,Şehitkamil'de bebek maması ve su ihtiyacı var 10 aile,1,"[""gıda-su""]","Şehitkamil, Gaziantep",10,3
+58,Türkoğlu Kurtuluş mh. 2 aile açıkta kaldı çadır lazım ulaşabilecek olan Ayşe Demir 0542 841 16 94 #AfetBölgesi #deprem,1,"[""barınma""]","Kurtuluş Mahallesi, Türkoğlu, Kahramanmaraş",2,2
+59,"Çadır kampanyamıza bağış yapabilirsiniz, link profilde #AfetBölgesi #deprem",0,[],,,1
+60,Hatay Altınözü 4 yaralı var ambulans gerekiyor acil,1,"[""sağlık""]","Altınözü, Hatay",4,4
+61,Kurtuluş Mahallesi Payas/Hatay iki kişi var su ve gıda lazım,1,"[""gıda-su""]","Kurtuluş Mahallesi, Payas, Hatay",2,3
+62,"Yavuz Selim mh. Battalgazi/Malatya 7 yaralı var, çadır ve ilaç gerekiyor #deprem",1,"[""sağlık"", ""barınma""]","Yavuz Selim Mahallesi, Battalgazi, Malatya",7,4
+63,Lütfen paylaşın: Defne'de 12 kişi açıkta kaldı çadır ve su lazım #deprem,1,"[""gıda-su"", ""barınma""]","Defne, Hatay",12,3
+64,Altınözü 10 yaralı var ambulans gerekiyor acil,1,"[""sağlık""]","Altınözü, Hatay",10,4
+65,RT Defne İstiklal Mah. 5 kişi kalacak yer yok konteyner ihtiyacı var ulaşabilecek olan Ali Yılmaz 0556 520 18 92 😢🙏,1,"[""barınma""]","İstiklal Mahallesi, Defne, Hatay",5,2
+66,"Hayvan dostlarımızı da unutmayalım, mama bağışı yapabilirsiniz",0,[],,,1
+67,"Kahramanmaraş halkına geçmiş olsun, yaralılara acil şifalar 😢🙏",0,[],,,1
+68,AFAD açıklama yaptı: Hatay merkezli 7.7 büyüklüğünde deprem !!!,0,[],,,1
+69,Hürriyet Mahallesi Yayladağı/Hatay 5 kişi enkaz altında iş makinesi gerekiyor lütfen yardım #AfetBölgesi #deprem,1,"[""arama-kurtarma""]","Hürriyet Mahallesi, Yayladağı, Hatay",5,5
+70,ACİL!!! Kahramanmaraş Onikişubat Gazi Mah. 10 kişi enkaz altında ses geliyor ulaşabilecek olan Mustafa Şahin 0545 459 32 60,1,"[""arama-kurtarma""]","Gazi Mahallesi, Onikişubat, Kahramanmaraş",10,5
+71,Deprem bölgesinden son haberler: arama kurtarma çalışmaları sürüyor 🙏,0,[],,,1
+72,"Gönüllü olarak Adıyaman bölgesine gidiyoruz, haber vereceğiz #deprem",0,[],,,1
+73,Hatay Yayladağı Barbaros mh. beş yaralı var ambulans gerekiyor acil ulaşabilecek olan Ayşe Demir 0549 443 92 78 https://t.co/x1y2z3,1,"[""sağlık""]","Barbaros Mahallesi, Yayladağı, Hatay",5,4
+74,Kızılay Kahramanmaraş bölgesine sahra hastanesi kurdu,0,[],,,1
+75,RT Dulkadiroğlu'da iki kişi enkaz altında yaralılar var ambulans lazım 😢🙏,1,"[""arama-kurtarma"", ""sağlık""]","Dulkadiroğlu, Kahramanmaraş",2,5
+76,AFAD açıklama yaptı: Kahramanmaraş merkezli 7.7 büyüklüğünde deprem,0,[],,,1
+77,Kahramanmaraş Pazarcık binada 12 kişi göçük altında kaldı kurtarma ekibi lazım ulaşabilecek olan Mehmet Kaya 0542 108 32 60,1,"[""arama-kurtarma""]","Pazarcık, Kahramanmaraş",12,5
+78,"Tüm deprem bölgesine geçmiş olsun, Allah yardımcımız olsun https://t.co/x1y2z3",0,[],,,1
+79,Defne Cumhuriyet Mahallesi 4 aileye ısıtıcı ve battaniye lazım ulaşabilecek olan Elif Aydın 0557 464 25 43,1,"[""barınma""]","Cumhuriyet Mahallesi, Defne, Hatay",4,2
+80,Gölbaşı'da 10 aileye ısıtıcı ve battaniye lazım,1,"[""barınma""]","Gölbaşı, Adıyaman",10,2
+81,"Lütfen ulaşın Hatay Belen beş kişi mahsur kaldı, vinç lazım ulaşabilecek olan Mustafa Şahin 0530 682 16 78 https://t.co/x1y2z3",1,"[""arama-kurtarma""]","Belen, Hatay",5,5
+82,"Tüm deprem bölgesine geçmiş olsun, Allah yardımcımız olsun",0,[],,,1
+83,"Erzin için ihtiyaç kalmadı, talepler karşılandı 🙏",0,[],,,1
+84,"Kahramanmaraş halkına geçmiş olsun, yaralılara acil şifalar",0,[],,,1
+85,Hatay için dualarımız sizinle !!!,0,[],,,1
+86,"Kumlu bölgesinde enkazdan 3 kişi kurtarıldı, emeği geçen herkese teşekkür ederiz 🙏",0,[],,,1
+87,Kahramanmaraş Türkoğlu Bahçelievler mah. insülin ihtiyacı var üç kişi şeker hastası acil ulaşabilecek olan Ayşe Demir 0531 694 90 78 !!!,1,"[""sağlık""]","Bahçelievler Mahallesi, Türkoğlu, Kahramanmaraş",3,4
+88,"Besni için ihtiyaç kalmadı, talepler karşılandı #AfetBölgesi #deprem",0,[],,,1
+89,"Düziçi Haraparası Mahallesi 10 kişi enkaz altında, su lazım ulaşabilecek olan Ali Yılmaz 0544 450 73 13 https://t.co/x1y2z3",1,"[""arama-kurtarma"", ""gıda-su""]","Haraparası Mahallesi, Düziçi, Osmaniye",10,5
+90,Hatay Kırıkhan 8 aileye ısıtıcı ve battaniye lazım ulaşabilecek olan Zeynep Çelik 0551 537 60 64 !!!,1,"[""barınma""]","Kırıkhan, Hatay",8,2
+91,Saraykent mah. Kırıkhan/Hatay binada 3 kişi göçük altında kaldı kurtarma ekibi lazım,1,"[""arama-kurtarma""]","Saraykent Mahallesi, Kırıkhan, Hatay",3,5
+92,Kızılay Kahramanmaraş bölgesine sahra hastanesi kurdu 😢🙏,0,[],,,1
+93,"Esentepe Mahallesi Payas/Hatay 5 kişi enkaz altında, su lazım !!!",1,"[""arama-kurtarma"", ""gıda-su""]","Esentepe Mahallesi, Payas, Hatay",5,5
+94,Samandağ'de insülin ihtiyacı var üç kişi şeker hastası acil 😢🙏,1,"[""sağlık""]","Samandağ, Hatay",3,4
+95,Saraykent mh. Arsuz/Hatay 4 yaralı var ambulans gerekiyor acil,1,"[""sağlık""]","Saraykent Mahallesi, Arsuz, Hatay",4,4
+96,Gazi mh. Defne/Hatay bebek maması ve su ihtiyacı var beş aile ulaşabilecek olan Ali Yılmaz 0532 163 24 83 #AfetBölgesi #deprem,1,"[""gıda-su""]","Gazi Mahallesi, Defne, Hatay",5,3
+97,"Lütfen ulaşın Hatay Belen 2 kişi mahsur kaldı, vinç lazım ulaşabilecek olan Mustafa Şahin 0535 416 36 25 #deprem",1,"[""arama-kurtarma""]","Belen, Hatay",2,5
+98,"Tüm deprem bölgesine geçmiş olsun, Allah yardımcımız olsun",0,[],,,1
+99,Kurtuluş Mahallesi Payas/Hatay iki kişi var su ve gıda lazım,1,"[""gıda-su""]","Kurtuluş Mahallesi, Payas, Hatay",2,3
+100,Hatay Altınözü Odabaşı mah. 7 kişi enkaz altında iş makinesi gerekiyor lütfen yardım,1,"[""arama-kurtarma""]","Odabaşı Mahallesi, Altınözü, Hatay",7,5
+101,Duyalım! Adıyaman Besni Armutlu mh. 3 kişi var su ve gıda lazım ulaşabilecek olan Mehmet Kaya 0556 290 46 71 😢🙏,1,"[""gıda-su""]","Armutlu Mahallesi, Besni, Adıyaman",3,3
+102,Hatay Defne 7 kişi var su ve gıda lazım 🙏,1,"[""gıda-su""]","Defne, Hatay",7,3
+103,"Tüm deprem bölgesine geçmiş olsun, Allah yardımcımız olsun 😢🙏",0,[],,,1
+104,"Lütfen paylaşın: Lütfen ulaşın Hatay Belen beş kişi mahsur kaldı, vinç lazım ulaşabilecek olan Mustafa Şahin 0530 682 16 78 https://t.co/x1y2z3",1,"[""arama-kurtarma""]","Belen, Hatay",5,5
+105,"Çadır kampanyamıza bağış yapabilirsiniz, link profilde",0,[],,,1
+106,Kahramanmaraş için battaniye toplama merkezi belediye binasında !!!,0,[],,,1
+107,Şehitkamil Saraykent Mah. 2 kişi açıkta kaldı çadır ve su lazım !!!,1,"[""gıda-su"", ""barınma""]","Saraykent Mahallesi, Şehitkamil, Gaziantep",2,3
+108,Hatay için battaniye toplama merkezi belediye binasında 😢🙏,0,[],,,1
+109,"Tüm deprem bölgesine geçmiş olsun, Allah yardımcımız olsun 🙏",0,[],,,1
+110,Pazarcık bebek maması ve su ihtiyacı var 10 aile https://t.co/x1y2z3,1,"[""gıda-su""]","Pazarcık, Kahramanmaraş",10,3
+111,"Hassa için ihtiyaç kalmadı, talepler karşılandı !!!",0,[],,,1
+112,Haraparası mah. Elbistan/Kahramanmaraş 6 kişi soğuktan donuyor battaniye ve çadır gerekli 🙏,1,"[""barınma""]","Haraparası Mahallesi, Elbistan, Kahramanmaraş",6,2
+113,Yenişehir Mahallesi İslahiye/Gaziantep beş kişi kalacak yer yok konteyner ihtiyacı var #deprem,1,"[""barınma""]","Yenişehir Mahallesi, İslahiye, Gaziantep",5,2
+114,"Dörtyol bölgesinde enkazdan 3 kişi kurtarıldı, emeği geçen herkese teşekkür ederiz #AfetBölgesi #deprem",0,[],,,1
+115,Malatya Yeşilyurt Akevler mah. diyaliz hastası 10 kişi var hastaneye ulaşamıyor yardım edin 🙏,1,"[""sağlık""]","Akevler Mahallesi, Yeşilyurt, Malatya",10,4
+116,"Yayladağı için ihtiyaç kalmadı, talepler karşılandı https://t.co/x1y2z3",0,[],,,1
+117,"Hayvan dostlarımızı da unutmayalım, mama bağışı yapabilirsiniz",0,[],,,1
+118,Saraykent Mahallesi İslahiye/Gaziantep 12 kişi kalacak yer yok konteyner ihtiyacı var ulaşabilecek olan Mustafa Şahin 0539 254 58 91,1,"[""barınma""]","Saraykent Mahallesi, İslahiye, Gaziantep",12,2
+119,"Göksun bölgesinde enkazdan 3 kişi kurtarıldı, emeği geçen herkese teşekkür ederiz",0,[],,,1
+120,Lütfen paylaşın: İslahiye üç kişi yaralı doktor ve ilaç lazım,1,"[""sağlık""]","İslahiye, Gaziantep",3,4
+121,"Payas bölgesinde enkazdan 3 kişi kurtarıldı, emeği geçen herkese teşekkür ederiz 🙏",0,[],,,1
+122,"Lütfen ulaşın Dulkadiroğlu beş kişi mahsur kaldı, vinç lazım",1,"[""arama-kurtarma""]","Dulkadiroğlu, Kahramanmaraş",5,5
+123,Kızılay Hatay bölgesine sahra hastanesi kurdu,0,[],,,1
+124,"Tüm deprem bölgesine geçmiş olsun, Allah yardımcımız olsun",0,[],,,1
+125,"Hürriyet Mah. Şahinbey/Gaziantep 7 kişi enkaz altında, su lazım 🙏",1,"[""arama-kurtarma"", ""gıda-su""]","Hürriyet Mahallesi, Şahinbey, Gaziantep",7,5
+126,Reyhanlı Saraykent mah. 3 yaralı var ambulans gerekiyor acil #AfetBölgesi #deprem,1,"[""sağlık""]","Saraykent Mahallesi, Reyhanlı, Hatay",3,4
+127,Dulkadiroğlu'da iki kişi enkaz altında yaralılar var ambulans lazım 😢🙏,1,"[""arama-kurtarma"", ""sağlık""]","Dulkadiroğlu, Kahramanmaraş",2,5
+128,Yeşilyurt'de 8 kişi aç kaldı erzak gönderin ulaşabilecek olan Ali Yılmaz 0532 399 57 88 #deprem,1,"[""gıda-su""]","Yeşilyurt, Malatya",8,3
+129,"Tüm deprem bölgesine geçmiş olsun, Allah yardımcımız olsun",0,[],,,1
+130,Gazi mh. Defne/Hatay 12 kişi enkaz altında yaralılar var ambulans lazım #deprem,1,"[""arama-kurtarma"", ""sağlık""]","Gazi Mahallesi, Defne, Hatay",12,5
+131,Belen Yavuz Selim mah. 12 aile açıkta kaldı çadır lazım 🙏,1,"[""barınma""]","Yavuz Selim Mahallesi, Belen, Hatay",12,2
+132,Hürriyet mh. Altınözü/Hatay insülin ihtiyacı var beş kişi şeker hastası acil 😢🙏,1,"[""sağlık""]","Hürriyet Mahallesi, Altınözü, Hatay",5,4
+133,Nurhak Yavuz Selim Mah. 10 kişi açıkta kaldı çadır ve su lazım ulaşabilecek olan Elif Aydın 0541 472 69 64,1,"[""gıda-su"", ""barınma""]","Yavuz Selim Mahallesi, Nurhak, Kahramanmaraş",10,3
+134,RT Belen'de 4 aile açıkta kaldı çadır lazım 😢🙏,1,"[""barınma""]","Belen, Hatay",4,2
+135,AFAD açıklama yaptı: Hatay merkezli 7.7 büyüklüğünde deprem https://t.co/x1y2z3,0,[],,,1
+136,Hatay Reyhanlı Gazi Mahallesi insülin ihtiyacı var 4 kişi şeker hastası acil ulaşabilecek olan Elif Aydın 0535 822 49 20 https://t.co/x1y2z3,1,"[""sağlık""]","Gazi Mahallesi, Reyhanlı, Hatay",4,4
+137,"Kumlu için ihtiyaç kalmadı, talepler karşılandı",0,[],,,1
+138,Odabaşı mh. Besni/Adıyaman 8 kişiyiz içme suyu kalmadı yardım https://t.co/x1y2z3,1,"[""gıda-su""]","Odabaşı Mahallesi, Besni, Adıyaman",8,3
+139,Türkoğlu'da 12 kişi kalacak yer yok konteyner ihtiyacı var #AfetBölgesi #deprem,1,"[""barınma""]","Türkoğlu, Kahramanmaraş",12,2
+140,Yeşilyurt'de insülin ihtiyacı var 10 kişi şeker hastası acil,1,"[""sağlık""]","Yeşilyurt, Malatya",10,4
+141,Onikişubat Ekinci Mahallesi 3 kişi kalacak yer yok konteyner ihtiyacı var ulaşabilecek olan Mehmet Kaya 0541 465 58 75,1,"[""barınma""]","Ekinci Mahallesi, Onikişubat, Kahramanmaraş",3,2
+142,"Kahramanmaraş halkına geçmiş olsun, yaralılara acil şifalar #AfetBölgesi #deprem",0,[],,,1
+143,Osmaniye bölgesine 5 tır su ve gıda yola çıktı !!!,0,[],,,1
+144,Elbistan İstiklal mah. 6 aileye ısıtıcı ve battaniye lazım ulaşabilecek olan Mehmet Kaya 0557 276 18 78,1,"[""barınma""]","İstiklal Mahallesi, Elbistan, Kahramanmaraş",6,2
+145,Bahçelievler Mah. Besni/Adıyaman iki aile açıkta kaldı çadır lazım !!!,1,"[""barınma""]","Bahçelievler Mahallesi, Besni, Adıyaman",2,2
+146,RT ACİL!!! Hatay Defne Esentepe mah. 2 kişi enkaz altında ses geliyor https://t.co/x1y2z3,1,"[""arama-kurtarma""]","Esentepe Mahallesi, Defne, Hatay",2,5
+147,Reyhanlı Saraykent mah. 3 yaralı var ambulans gerekiyor acil #AfetBölgesi #deprem,1,"[""sağlık""]","Saraykent Mahallesi, Reyhanlı, Hatay",3,4
+148,Hatay Kumlu Kanatlı Mah. 7 aileye ısıtıcı ve battaniye lazım #deprem,1,"[""barınma""]","Kanatlı Mahallesi, Kumlu, Hatay",7,2
+149,Antakya'da 7 yaralı var ambulans gerekiyor acil,1,"[""sağlık""]","Antakya, Hatay",7,4
+150,"Doğanşehir Cumhuriyet Mahallesi 2 yaralı var, çadır ve ilaç gerekiyor !!!",1,"[""sağlık"", ""barınma""]","Cumhuriyet Mahallesi, Doğanşehir, Malatya",2,4
+151,Nurhak'de bebek maması ve su ihtiyacı var 6 aile,1,"[""gıda-su""]","Nurhak, Kahramanmaraş",6,3
+152,Kahramanmaraş Onikişubat 8 kişi enkaz altında iş makinesi gerekiyor lütfen yardım 😢🙏,1,"[""arama-kurtarma""]","Onikişubat, Kahramanmaraş",8,5
+153,Hatay Dörtyol Gazi mah. 10 kişi enkaz altında iş makinesi gerekiyor lütfen yardım ulaşabilecek olan Ali Yılmaz 0545 380 68 67 !!!,1,"[""arama-kurtarma""]","Gazi Mahallesi, Dörtyol, Hatay",10,5
+154,AFAD açıklama yaptı: Kahramanmaraş merkezli 7.7 büyüklüğünde deprem,0,[],,,1
+155,Kumlu üç kişi var su ve gıda lazım,1,"[""gıda-su""]","Kumlu, Hatay",3,3
+156,"Elbistan bölgesinde enkazdan 3 kişi kurtarıldı, emeği geçen herkese teşekkür ederiz !!!",0,[],,,1
+157,AFAD açıklama yaptı: Gaziantep merkezli 7.7 büyüklüğünde deprem https://t.co/x1y2z3,0,[],,,1
+158,Kızılay Hatay bölgesine sahra hastanesi kurdu,0,[],,,1
+159,"Kahramanmaraş halkına geçmiş olsun, yaralılara acil şifalar #AfetBölgesi #deprem",0,[],,,1
+160,ACİL!!! Pazarcık Yenişehir Mah. beş kişi enkaz altında ses geliyor 😢🙏,1,"[""arama-kurtarma""]","Yenişehir Mahallesi, Pazarcık, Kahramanmaraş",5,5
+161,Deprem bölgesinden son haberler: arama kurtarma çalışmaları sürüyor #AfetBölgesi #deprem,0,[],,,1
+162,Deprem bölgesinden son haberler: arama kurtarma çalışmaları sürüyor #AfetBölgesi #deprem,0,[],,,1
+163,ACİL!!! Kahramanmaraş Afşin Odabaşı mah. 5 kişi enkaz altında ses geliyor,1,"[""arama-kurtarma""]","Odabaşı Mahallesi, Afşin, Kahramanmaraş",5,5
+164,Kırıkhan beş kişiyiz içme suyu kalmadı yardım #AfetBölgesi #deprem,1,"[""gıda-su""]","Kırıkhan, Hatay",5,3
+165,Şahinbey Şazibey mh. insülin ihtiyacı var 10 kişi şeker hastası acil ulaşabilecek olan Elif Aydın 0542 322 47 51,1,"[""sağlık""]","Şazibey Mahallesi, Şahinbey, Gaziantep",10,4
+166,AFAD açıklama yaptı: Kahramanmaraş merkezli 7.7 büyüklüğünde deprem https://t.co/x1y2z3,0,[],,,1
+167,Ekinci mh. Nurdağı/Gaziantep bebek maması ve su ihtiyacı var 12 aile ulaşabilecek olan Elif Aydın 0551 386 25 17 😢🙏,1,"[""gıda-su""]","Ekinci Mahallesi, Nurdağı, Gaziantep",12,3
+168,ACİL!!! Battalgazi Şazibey Mah. 4 kişi enkaz altında ses geliyor ulaşabilecek olan Zeynep Çelik 0532 997 35 93 🙏,1,"[""arama-kurtarma""]","Şazibey Mahallesi, Battalgazi, Malatya",4,5
+169,Duyalım! Defne'de 12 kişi açıkta kaldı çadır ve su lazım #deprem,1,"[""gıda-su"", ""barınma""]","Defne, Hatay",12,3
+170,"Gönüllü olarak Gaziantep bölgesine gidiyoruz, haber vereceğiz",0,[],,,1
+171,"Gönüllü olarak Hatay bölgesine gidiyoruz, haber vereceğiz 😢🙏",0,[],,,1
+172,"Antakya bölgesinde enkazdan 3 kişi kurtarıldı, emeği geçen herkese teşekkür ederiz 🙏",0,[],,,1
+173,"Kanatlı mah. Türkoğlu/Kahramanmaraş beş kişi enkaz altında, su lazım #deprem",1,"[""arama-kurtarma"", ""gıda-su""]","Kanatlı Mahallesi, Türkoğlu, Kahramanmaraş",5,5
+174,Gaziantep bölgesine 5 tır su ve gıda yola çıktı 🙏,0,[],,,1
+175,Cumhuriyet Mah. Nurdağı/Gaziantep diyaliz hastası 2 kişi var hastaneye ulaşamıyor yardım edin 😢🙏,1,"[""sağlık""]","Cumhuriyet Mahallesi, Nurdağı, Gaziantep",2,4
+176,"Nurhak iki yaralı var, çadır ve ilaç gerekiyor",1,"[""sağlık"", ""barınma""]","Nurhak, Kahramanmaraş",2,4
+177,AFAD açıklama yaptı: Hatay merkezli 7.7 büyüklüğünde deprem 🙏,0,[],,,1
+178,Hatay için dualarımız sizinle,0,[],,,1
+179,AFAD açıklama yaptı: Kahramanmaraş merkezli 7.7 büyüklüğünde deprem 😢🙏,0,[],,,1
+180,"Gönüllü olarak Kahramanmaraş bölgesine gidiyoruz, haber vereceğiz 🙏",0,[],,,1
+181,Türkoğlu Akevler mh. 6 yaralı var ambulans gerekiyor acil,1,"[""sağlık""]","Akevler Mahallesi, Türkoğlu, Kahramanmaraş",6,4
+182,Hatay bölgesine 5 tır su ve gıda yola çıktı,0,[],,,1
+183,Kızılay Hatay bölgesine sahra hastanesi kurdu,0,[],,,1
+184,Kahramanmaraş Göksun Saraykent Mah. binada 10 kişi göçük altında kaldı kurtarma ekibi lazım !!!,1,"[""arama-kurtarma""]","Saraykent Mahallesi, Göksun, Kahramanmaraş",10,5
+185,"Arsuz ilçesine çadırlar ulaştırıldı, teşekkürler 🙏",0,[],,,1
+186,"Hayvan dostlarımızı da unutmayalım, mama bağışı yapabilirsiniz 🙏",0,[],,,1
+187,ACİL!!! Hatay Antakya 6 kişi enkaz altında ses geliyor #AfetBölgesi #deprem,1,"[""arama-kurtarma""]","Antakya, Hatay",6,5
+188,Hatay Defne 3 kişi yaralı doktor ve ilaç lazım 🙏,1,"[""sağlık""]","Defne, Hatay",3,4
+189,Kırıkhan 6 kişi var su ve gıda lazım ulaşabilecek olan Zeynep Çelik 0540 699 12 79 #AfetBölgesi #deprem,1,"[""gıda-su""]","Kırıkhan, Hatay",6,3
+190,Odabaşı mah. Şahinbey/Gaziantep beş kişiyiz içme suyu kalmadı yardım,1,"[""gıda-su""]","Odabaşı Mahallesi, Şahinbey, Gaziantep",5,3
+191,Afşin 5 aileye ısıtıcı ve battaniye lazım,1,"[""barınma""]","Afşin, Kahramanmaraş",5,2
+192,RT Adıyaman Besni Ekinci mah. 2 kişi açıkta kaldı çadır ve su lazım,1,"[""gıda-su"", ""barınma""]","Ekinci Mahallesi, Besni, Adıyaman",2,3
+193,Hatay Defne 4 kişi enkaz altında iş makinesi gerekiyor lütfen yardım https://t.co/x1y2z3,1,"[""arama-kurtarma""]","Defne, Hatay",4,5
+194,Kanatlı Mah. Dulkadiroğlu/Kahramanmaraş 7 kişi açıkta kaldı çadır ve su lazım #AfetBölgesi #deprem,1,"[""gıda-su"", ""barınma""]","Kanatlı Mahallesi, Dulkadiroğlu, Kahramanmaraş",7,3
+195,Ekinci mah. Samandağ/Hatay üç kişi kalacak yer yok konteyner ihtiyacı var 🙏,1,"[""barınma""]","Ekinci Mahallesi, Samandağ, Hatay",3,2
+196,"İskenderun için ihtiyaç kalmadı, talepler karşılandı",0,[],,,1
+197,Gaziantep bölgesine 5 tır su ve gıda yola çıktı 😢🙏,0,[],,,1
+198,Kırıkhan Atatürk Mahallesi insülin ihtiyacı var beş kişi şeker hastası acil ulaşabilecek olan Ayşe Demir 0530 977 28 87 #deprem,1,"[""sağlık""]","Atatürk Mahallesi, Kırıkhan, Hatay",5,4
+199,Hatay Hassa Şazibey Mah. 6 kişi var su ve gıda lazım,1,"[""gıda-su""]","Şazibey Mahallesi, Hassa, Hatay",6,3
+200,"Gönüllü olarak Gaziantep bölgesine gidiyoruz, haber vereceğiz 😢🙏",0,[],,,1
+201,Doğanşehir Armutlu mah. 10 kişi kalacak yer yok konteyner ihtiyacı var !!!,1,"[""barınma""]","Armutlu Mahallesi, Doğanşehir, Malatya",10,2
+202,"Gaziantep halkına geçmiş olsun, yaralılara acil şifalar #AfetBölgesi #deprem",0,[],,,1
+203,Lütfen paylaşın: Hatay Payas Akevler mah. diyaliz hastası 12 kişi var hastaneye ulaşamıyor yardım edin ulaşabilecek olan Ayşe Demir 0530 864 47 27 https://t.co/x1y2z3,1,"[""sağlık""]","Akevler Mahallesi, Payas, Hatay",12,4
+204,Hatay Belen Bahçelievler mh. 12 kişi var su ve gıda lazım 🙏,1,"[""gıda-su""]","Bahçelievler Mahallesi, Belen, Hatay",12,3
+205,"Çadır kampanyamıza bağış yapabilirsiniz, link profilde #deprem",0,[],,,1
+206,Kahramanmaraş bölgesine 5 tır su ve gıda yola çıktı #deprem,0,[],,,1
+207,Doğanşehir Esentepe mh. diyaliz hastası 7 kişi var hastaneye ulaşamıyor yardım edin,1,"[""sağlık""]","Esentepe Mahallesi, Doğanşehir, Malatya",7,4
+208,"Gölbaşı için ihtiyaç kalmadı, talepler karşılandı 🙏",0,[],,,1
+209,Samandağ 3 kişi enkaz altında iş makinesi gerekiyor lütfen yardım,1,"[""arama-kurtarma""]","Samandağ, Hatay",3,5
+210,"Hayvan dostlarımızı da unutmayalım, mama bağışı yapabilirsiniz 🙏",0,[],,,1
+211,Kahramanmaraş Göksun Barbaros Mahallesi 5 kişi enkaz altında iş makinesi gerekiyor lütfen yardım,1,"[""arama-kurtarma""]","Barbaros Mahallesi, Göksun, Kahramanmaraş",5,5
+212,"Düziçi bölgesinde enkazdan 3 kişi kurtarıldı, emeği geçen herkese teşekkür ederiz 🙏",0,[],,,1
+213,"Besni için ihtiyaç kalmadı, talepler karşılandı",0,[],,,1
+214,"Dulkadiroğlu bölgesinde enkazdan 3 kişi kurtarıldı, emeği geçen herkese teşekkür ederiz 😢🙏",0,[],,,1
+215,Hassa'da binada 4 kişi göçük altında kaldı kurtarma ekibi lazım,1,"[""arama-kurtarma""]","Hassa, Hatay",4,5
+216,Erzin Ekinci Mahallesi binada 4 kişi göçük altında kaldı kurtarma ekibi lazım !!!,1,"[""arama-kurtarma""]","Ekinci Mahallesi, Erzin, Hatay",4,5
+217,"Kahramanmaraş halkına geçmiş olsun, yaralılara acil şifalar",0,[],,,1
+218,Duyalım! Şehitkamil Kurtuluş Mah. 10 kişi soğuktan donuyor battaniye ve çadır gerekli #deprem,1,"[""barınma""]","Kurtuluş Mahallesi, Şehitkamil, Gaziantep",10,2
+219,Hatay için dualarımız sizinle #AfetBölgesi #deprem,0,[],,,1
+220,"Adıyaman halkına geçmiş olsun, yaralılara acil şifalar",0,[],,,1
+221,Erzin bebek maması ve su ihtiyacı var 6 aile 😢🙏,1,"[""gıda-su""]","Erzin, Hatay",6,3
+222,Adıyaman için dualarımız sizinle !!!,0,[],,,1
+223,"Hayvan dostlarımızı da unutmayalım, mama bağışı yapabilirsiniz !!!",0,[],,,1
+224,Kahramanmaraş Pazarcık Cumhuriyet Mah. binada 6 kişi göçük altında kaldı kurtarma ekibi lazım #deprem,1,"[""arama-kurtarma""]","Cumhuriyet Mahallesi, Pazarcık, Kahramanmaraş",6,5
+225,AFAD açıklama yaptı: Osmaniye merkezli 7.7 büyüklüğünde deprem,0,[],,,1
+226,Kahramanmaraş için dualarımız sizinle 😢🙏,0,[],,,1
+227,AFAD açıklama yaptı: Hatay merkezli 7.7 büyüklüğünde deprem 🙏,0,[],,,1
+228,İskenderun 6 kişi aç kaldı erzak gönderin ulaşabilecek olan Zeynep Çelik 0536 864 90 11 !!!,1,"[""gıda-su""]","İskenderun, Hatay",6,3
+229,Hatay Arsuz 2 kişi enkaz altında iş makinesi gerekiyor lütfen yardım,1,"[""arama-kurtarma""]","Arsuz, Hatay",2,5
+230,"Çadır kampanyamıza bağış yapabilirsiniz, link profilde #deprem",0,[],,,1
+231,Hatay için battaniye toplama merkezi belediye binasında !!!,0,[],,,1
+232,Kızılay Gaziantep bölgesine sahra hastanesi kurdu 🙏,0,[],,,1
+233,Hatay için dualarımız sizinle #deprem,0,[],,,1
+234,Antakya Ekinci Mah. 12 yaralı var ambulans gerekiyor acil #deprem,1,"[""sağlık""]","Ekinci Mahallesi, Antakya, Hatay",12,4
+235,RT Antakya'da 7 yaralı var ambulans gerekiyor acil,1,"[""sağlık""]","Antakya, Hatay",7,4
+236,Yavuz Selim mh. İskenderun/Hatay 2 kişi aç kaldı erzak gönderin ulaşabilecek olan Zeynep Çelik 0532 142 34 90,1,"[""gıda-su""]","Yavuz Selim Mahallesi, İskenderun, Hatay",2,3
+237,Pazarcık bebek maması ve su ihtiyacı var 10 aile https://t.co/x1y2z3,1,"[""gıda-su""]","Pazarcık, Kahramanmaraş",10,3
+238,"Cumhuriyet mah. Samandağ/Hatay 4 kişi enkaz altında, su lazım 🙏",1,"[""arama-kurtarma"", ""gıda-su""]","Cumhuriyet Mahallesi, Samandağ, Hatay",4,5
+239,"Osmaniye Düziçi Yavuz Selim mh. 6 kişi enkaz altında, su lazım 😢🙏",1,"[""arama-kurtarma"", ""gıda-su""]","Yavuz Selim Mahallesi, Düziçi, Osmaniye",6,5
+240,Fatih mah. Defne/Hatay 5 kişi yaralı doktor ve ilaç lazım !!!,1,"[""sağlık""]","Fatih Mahallesi, Defne, Hatay",5,4
+241,Defne Saraykent Mah. 8 kişi soğuktan donuyor battaniye ve çadır gerekli,1,"[""barınma""]","Saraykent Mahallesi, Defne, Hatay",8,2
+242,Dörtyol Atatürk mah. diyaliz hastası 2 kişi var hastaneye ulaşamıyor yardım edin ulaşabilecek olan Mehmet Kaya 0542 109 71 76 !!!,1,"[""sağlık""]","Atatürk Mahallesi, Dörtyol, Hatay",2,4
+243,Payas Akevler Mah. 2 kişi kalacak yer yok konteyner ihtiyacı var ulaşabilecek olan Ayşe Demir 0541 271 22 82 https://t.co/x1y2z3,1,"[""barınma""]","Akevler Mahallesi, Payas, Hatay",2,2
+244,AFAD açıklama yaptı: Gaziantep merkezli 7.7 büyüklüğünde deprem,0,[],,,1
+245,Hatay için dualarımız sizinle,0,[],,,1
+246,"Çadır kampanyamıza bağış yapabilirsiniz, link profilde #deprem",0,[],,,1
+247,"Gönüllü olarak Kahramanmaraş bölgesine gidiyoruz, haber vereceğiz",0,[],,,1
+248,Hatay için dualarımız sizinle,0,[],,,1
+249,"Hayvan dostlarımızı da unutmayalım, mama bağışı yapabilirsiniz",0,[],,,1
+250,Cumhuriyet Mah. Şehitkamil/Gaziantep iki kişi enkaz altında iş makinesi gerekiyor lütfen yardım ulaşabilecek olan Zeynep Çelik 0550 335 37 92 https://t.co/x1y2z3,1,"[""arama-kurtarma""]","Cumhuriyet Mahallesi, Şehitkamil, Gaziantep",2,5
+251,Hatay Belen 12 yaralı var ambulans gerekiyor acil,1,"[""sağlık""]","Belen, Hatay",12,4
+252,Yayladağı'da iki kişi yaralı doktor ve ilaç lazım ulaşabilecek olan Ali Yılmaz 0541 831 96 89,1,"[""sağlık""]","Yayladağı, Hatay",2,4
+253,Kahramanmaraş için battaniye toplama merkezi belediye binasında,0,[],,,1
+254,Göksun İstiklal Mahallesi bebek maması ve su ihtiyacı var 8 aile ulaşabilecek olan Zeynep Çelik 0544 145 87 12 #deprem,1,"[""gıda-su""]","İstiklal Mahallesi, Göksun, Kahramanmaraş",8,3
+255,Hatay Erzin Fatih Mahallesi binada 3 kişi göçük altında kaldı kurtarma ekibi lazım,1,"[""arama-kurtarma""]","Fatih Mahallesi, Erzin, Hatay",3,5
+256,"Kahramanmaraş Afşin Fatih mh. 5 yaralı var, çadır ve ilaç gerekiyor",1,"[""sağlık"", ""barınma""]","Fatih Mahallesi, Afşin, Kahramanmaraş",5,4
+257,"Gaziantep halkına geçmiş olsun, yaralılara acil şifalar 😢🙏",0,[],,,1
+258,Deprem bölgesinden son haberler: arama kurtarma çalışmaları sürüyor,0,[],,,1
+259,"Altınözü için ihtiyaç kalmadı, talepler karşılandı #AfetBölgesi #deprem",0,[],,,1
+260,"Duyalım! Lütfen ulaşın Payas 5 kişi mahsur kaldı, vinç lazım #AfetBölgesi #deprem",1,"[""arama-kurtarma""]","Payas, Hatay",5,5
+261,Hatay Reyhanlı Saraykent Mah. 12 kişi var su ve gıda lazım 😢🙏,1,"[""gıda-su""]","Saraykent Mahallesi, Reyhanlı, Hatay",12,3
+262,"Düziçi bölgesinde enkazdan 3 kişi kurtarıldı, emeği geçen herkese teşekkür ederiz #AfetBölgesi #deprem",0,[],,,1
+263,Kanatlı Mahallesi Afşin/Kahramanmaraş diyaliz hastası 7 kişi var hastaneye ulaşamıyor yardım edin 😢🙏,1,"[""sağlık""]","Kanatlı Mahallesi, Afşin, Kahramanmaraş",7,4
+264,Barbaros mh. İskenderun/Hatay 6 kişi enkaz altında yaralılar var ambulans lazım !!!,1,"[""arama-kurtarma"", ""sağlık""]","Barbaros Mahallesi, İskenderun, Hatay",6,5
+265,Duyalım! Gaziantep Şahinbey insülin ihtiyacı var iki kişi şeker hastası acil 😢🙏,1,"[""sağlık""]","Şahinbey, Gaziantep",2,4
+266,Defne'de 12 kişi açıkta kaldı çadır ve su lazım #deprem,1,"[""gıda-su"", ""barınma""]","Defne, Hatay",12,3
+267,"Çadır kampanyamıza bağış yapabilirsiniz, link profilde",0,[],,,1
+268,"Yavuz Selim Mahallesi Gölbaşı/Adıyaman 12 kişi enkaz altında, su lazım",1,"[""arama-kurtarma"", ""gıda-su""]","Yavuz Selim Mahallesi, Gölbaşı, Adıyaman",12,5
+269,"Şehitkamil ilçesine çadırlar ulaştırıldı, teşekkürler",0,[],,,1
+270,Yeşilyurt'de 5 kişi açıkta kaldı çadır ve su lazım ulaşabilecek olan Ali Yılmaz 0547 194 25 74 🙏,1,"[""gıda-su"", ""barınma""]","Yeşilyurt, Malatya",5,3
+271,Kahta 8 aileye ısıtıcı ve battaniye lazım #deprem,1,"[""barınma""]","Kahta, Adıyaman",8,2
+272,"Hassa Kanatlı Mahallesi 4 kişi enkaz altında, su lazım",1,"[""arama-kurtarma"", ""gıda-su""]","Kanatlı Mahallesi, Hassa, Hatay",4,5
+273,Nurhak üç aileye ısıtıcı ve battaniye lazım !!!,1,"[""barınma""]","Nurhak, Kahramanmaraş",3,2
+274,Deprem bölgesinden son haberler: arama kurtarma çalışmaları sürüyor https://t.co/x1y2z3,0,[],,,1
+275,"Nurhak Bahçelievler mh. 4 yaralı var, çadır ve ilaç gerekiyor ulaşabilecek olan Elif Aydın 0559 456 54 62 https://t.co/x1y2z3",1,"[""sağlık"", ""barınma""]","Bahçelievler Mahallesi, Nurhak, Kahramanmaraş",4,4
+276,"Hayvan dostlarımızı da unutmayalım, mama bağışı yapabilirsiniz",0,[],,,1
+277,AFAD açıklama yaptı: Kahramanmaraş merkezli 7.7 büyüklüğünde deprem !!!,0,[],,,1
+278,"Gönüllü olarak Kahramanmaraş bölgesine gidiyoruz, haber vereceğiz 😢🙏",0,[],,,1
+279,"Tüm deprem bölgesine geçmiş olsun, Allah yardımcımız olsun",0,[],,,1
+280,"Hatay halkına geçmiş olsun, yaralılara acil şifalar",0,[],,,1
+281,"Kahramanmaraş halkına geçmiş olsun, yaralılara acil şifalar 🙏",0,[],,,1
+282,"Lütfen ulaşın Hatay Belen Atatürk Mahallesi 4 kişi mahsur kaldı, vinç lazım #deprem",1,"[""arama-kurtarma""]","Atatürk Mahallesi, Belen, Hatay",4,5
+283,Şehitkamil Fatih mh. beş aile açıkta kaldı çadır lazım !!!,1,"[""barınma""]","Fatih Mahallesi, Şehitkamil, Gaziantep",5,2
+284,Göksun Kanatlı Mah. 3 kişi soğuktan donuyor battaniye ve çadır gerekli ulaşabilecek olan Elif Aydın 0541 508 20 37 #AfetBölgesi #deprem,1,"[""barınma""]","Kanatlı Mahallesi, Göksun, Kahramanmaraş",3,2
+285,Pazarcık'de bebek maması ve su ihtiyacı var 8 aile,1,"[""gıda-su""]","Pazarcık, Kahramanmaraş",8,3
+286,Deprem bölgesinden son haberler: arama kurtarma çalışmaları sürüyor https://t.co/x1y2z3,0,[],,,1
+287,"Nurhak Hürriyet mh. 10 yaralı var, çadır ve ilaç gerekiyor ulaşabilecek olan Zeynep Çelik 0538 812 38 39 🙏",1,"[""sağlık"", ""barınma""]","Hürriyet Mahallesi, Nurhak, Kahramanmaraş",10,4
+288,"Tüm deprem bölgesine geçmiş olsun, Allah yardımcımız olsun 😢🙏",0,[],,,1
+289,"Hatay halkına geçmiş olsun, yaralılara acil şifalar !!!",0,[],,,1
+290,Kızılay Hatay bölgesine sahra hastanesi kurdu 🙏,0,[],,,1
+291,"Arsuz bölgesinde enkazdan 3 kişi kurtarıldı, emeği geçen herkese teşekkür ederiz #deprem",0,[],,,1
+292,"Kahramanmaraş halkına geçmiş olsun, yaralılara acil şifalar !!!",0,[],,,1
+293,ACİL!!! Bahçelievler Mahallesi Battalgazi/Malatya 5 kişi enkaz altında ses geliyor https://t.co/x1y2z3,1,"[""arama-kurtarma""]","Bahçelievler Mahallesi, Battalgazi, Malatya",5,5
+294,Defne İstiklal Mah. 5 kişi kalacak yer yok konteyner ihtiyacı var ulaşabilecek olan Ali Yılmaz 0556 520 18 92 😢🙏,1,"[""barınma""]","İstiklal Mahallesi, Defne, Hatay",5,2
+295,Hatay Payas Akevler mah. diyaliz hastası 12 kişi var hastaneye ulaşamıyor yardım edin ulaşabilecek olan Ayşe Demir 0530 864 47 27 https://t.co/x1y2z3,1,"[""sağlık""]","Akevler Mahallesi, Payas, Hatay",12,4
+296,İslahiye İstiklal mah. 2 kişi enkaz altında iş makinesi gerekiyor lütfen yardım 🙏,1,"[""arama-kurtarma""]","İstiklal Mahallesi, İslahiye, Gaziantep",2,5
+297,Hatay için dualarımız sizinle !!!,0,[],,,1
+298,Atatürk Mahallesi Altınözü/Hatay insülin ihtiyacı var 3 kişi şeker hastası acil,1,"[""sağlık""]","Atatürk Mahallesi, Altınözü, Hatay",3,4
+299,Arsuz Kanatlı Mahallesi 7 kişi açıkta kaldı çadır ve su lazım ulaşabilecek olan Zeynep Çelik 0557 895 42 63,1,"[""gıda-su"", ""barınma""]","Kanatlı Mahallesi, Arsuz, Hatay",7,3
+300,Hatay Dörtyol binada beş kişi göçük altında kaldı kurtarma ekibi lazım !!!,1,"[""arama-kurtarma""]","Dörtyol, Hatay",5,5
+301,"Gölbaşı ilçesine çadırlar ulaştırıldı, teşekkürler",0,[],,,1
+302,Hatay Erzin 3 kişi enkaz altında iş makinesi gerekiyor lütfen yardım #deprem,1,"[""arama-kurtarma""]","Erzin, Hatay",3,5
+303,Barbaros mh. Yayladağı/Hatay 6 kişi soğuktan donuyor battaniye ve çadır gerekli ulaşabilecek olan Mehmet Kaya 0531 852 89 35 #deprem,1,"[""barınma""]","Barbaros Mahallesi, Yayladağı, Hatay",6,2
+304,İstiklal mah. Şahinbey/Gaziantep binada 5 kişi göçük altında kaldı kurtarma ekibi lazım,1,"[""arama-kurtarma""]","İstiklal Mahallesi, Şahinbey, Gaziantep",5,5
+305,Hürriyet Mahallesi Reyhanlı/Hatay 5 kişi enkaz altında iş makinesi gerekiyor lütfen yardım #AfetBölgesi #deprem,1,"[""arama-kurtarma""]","Hürriyet Mahallesi, Reyhanlı, Hatay",5,5
+306,"Lütfen ulaşın Gaziantep Nurdağı Saraykent mah. 5 kişi mahsur kaldı, vinç lazım ulaşabilecek olan Elif Aydın 0545 471 34 34",1,"[""arama-kurtarma""]","Saraykent Mahallesi, Nurdağı, Gaziantep",5,5
+307,Gaziantep için dualarımız sizinle !!!,0,[],,,1
+308,Hatay Antakya Saraykent mh. 10 kişi açıkta kaldı çadır ve su lazım #deprem,1,"[""gıda-su"", ""barınma""]","Saraykent Mahallesi, Antakya, Hatay",10,3
+309,"Erzin ilçesine çadırlar ulaştırıldı, teşekkürler #AfetBölgesi #deprem",0,[],,,1
+310,Kahramanmaraş Nurhak Gazi Mah. 3 kişi yaralı doktor ve ilaç lazım https://t.co/x1y2z3,1,"[""sağlık""]","Gazi Mahallesi, Nurhak, Kahramanmaraş",3,4
+311,Yayladağı İstiklal Mah. 10 kişi enkaz altında yaralılar var ambulans lazım https://t.co/x1y2z3,1,"[""arama-kurtarma"", ""sağlık""]","İstiklal Mahallesi, Yayladağı, Hatay",10,5
+312,Pazarcık Barbaros mh. üç kişi enkaz altında yaralılar var ambulans lazım 🙏,1,"[""arama-kurtarma"", ""sağlık""]","Barbaros Mahallesi, Pazarcık, Kahramanmaraş",3,5
+313,İskenderun Yenişehir mh. 5 kişi enkaz altında iş makinesi gerekiyor lütfen yardım 😢🙏,1,"[""arama-kurtarma""]","Yenişehir Mahallesi, İskenderun, Hatay",5,5
+314,Türkoğlu diyaliz hastası iki kişi var hastaneye ulaşamıyor yardım edin,1,"[""sağlık""]","Türkoğlu, Kahramanmaraş",2,4
+315,Gaziantep için battaniye toplama merkezi belediye binasında #deprem,0,[],,,1
+316,Kahramanmaraş bölgesine 5 tır su ve gıda yola çıktı,0,[],,,1
+317,Adıyaman Kahta Haraparası mh. 2 kişi yaralı doktor ve ilaç lazım !!!,1,"[""sağlık""]","Haraparası Mahallesi, Kahta, Adıyaman",2,4
+318,Kızılay Adıyaman bölgesine sahra hastanesi kurdu https://t.co/x1y2z3,0,[],,,1
+319,"Çadır kampanyamıza bağış yapabilirsiniz, link profilde 😢🙏",0,[],,,1
+320,Ekinci Mah. Antakya/Hatay 5 kişi açıkta kaldı çadır ve su lazım ulaşabilecek olan Mustafa Şahin 0547 213 79 19 🙏,1,"[""gıda-su"", ""barınma""]","Ekinci Mahallesi, Antakya, Hatay",5,3
+321,Deprem bölgesinden son haberler: arama kurtarma çalışmaları sürüyor 😢🙏,0,[],,,1
+322,Deprem bölgesinden son haberler: arama kurtarma çalışmaları sürüyor https://t.co/x1y2z3,0,[],,,1
+323,"Tüm deprem bölgesine geçmiş olsun, Allah yardımcımız olsun !!!",0,[],,,1
+324,Kahramanmaraş Onikişubat beş aile açıkta kaldı çadır lazım #AfetBölgesi #deprem,1,"[""barınma""]","Onikişubat, Kahramanmaraş",5,2
+325,Hatay Arsuz Esentepe mh. 10 kişi aç kaldı erzak gönderin 🙏,1,"[""gıda-su""]","Esentepe Mahallesi, Arsuz, Hatay",10,3
+326,Adıyaman için battaniye toplama merkezi belediye binasında,0,[],,,1
+327,Hatay için battaniye toplama merkezi belediye binasında https://t.co/x1y2z3,0,[],,,1
+328,Hatay Payas 8 kişi enkaz altında iş makinesi gerekiyor lütfen yardım 😢🙏,1,"[""arama-kurtarma""]","Payas, Hatay",8,5
+329,Atatürk Mah. Battalgazi/Malatya binada 4 kişi göçük altında kaldı kurtarma ekibi lazım 😢🙏,1,"[""arama-kurtarma""]","Atatürk Mahallesi, Battalgazi, Malatya",4,5
+330,Türkoğlu 10 kişi açıkta kaldı çadır ve su lazım 🙏,1,"[""gıda-su"", ""barınma""]","Türkoğlu, Kahramanmaraş",10,3
+331,Kızılay Hatay bölgesine sahra hastanesi kurdu 😢🙏,0,[],,,1
+332,Deprem bölgesinden son haberler: arama kurtarma çalışmaları sürüyor https://t.co/x1y2z3,0,[],,,1
+333,"Çadır kampanyamıza bağış yapabilirsiniz, link profilde #deprem",0,[],,,1
+334,Hatay bölgesine 5 tır su ve gıda yola çıktı,0,[],,,1
+335,Adıyaman Besni Atatürk Mahallesi 2 kişiyiz içme suyu kalmadı yardım 😢🙏,1,"[""gıda-su""]","Atatürk Mahallesi, Besni, Adıyaman",2,3
+336,"Reyhanlı ilçesine çadırlar ulaştırıldı, teşekkürler",0,[],,,1
+337,RT Şehitkamil Saraykent Mah. 2 kişi açıkta kaldı çadır ve su lazım !!!,1,"[""gıda-su"", ""barınma""]","Saraykent Mahallesi, Şehitkamil, Gaziantep",2,3
+338,İslahiye üç kişi yaralı doktor ve ilaç lazım,1,"[""sağlık""]","İslahiye, Gaziantep",3,4
+339,Hatay için battaniye toplama merkezi belediye binasında,0,[],,,1
+340,Deprem bölgesinden son haberler: arama kurtarma çalışmaları sürüyor 😢🙏,0,[],,,1
+341,Ekinci mah. Yayladağı/Hatay 8 kişi soğuktan donuyor battaniye ve çadır gerekli,1,"[""barınma""]","Ekinci Mahallesi, Yayladağı, Hatay",8,2
+342,ACİL!!! İslahiye Esentepe Mahallesi beş kişi enkaz altında ses geliyor 🙏,1,"[""arama-kurtarma""]","Esentepe Mahallesi, İslahiye, Gaziantep",5,5
+343,AFAD açıklama yaptı: Adıyaman merkezli 7.7 büyüklüğünde deprem,0,[],,,1
+344,Hatay bölgesine 5 tır su ve gıda yola çıktı #deprem,0,[],,,1
+345,Malatya Battalgazi Gazi mh. 2 kişi kalacak yer yok konteyner ihtiyacı var ulaşabilecek olan Zeynep Çelik 0546 107 50 73 😢🙏,1,"[""barınma""]","Gazi Mahallesi, Battalgazi, Malatya",2,2
+346,Kırıkhan Şazibey mh. 8 kişi var su ve gıda lazım ulaşabilecek olan Ali Yılmaz 0532 334 32 16 #AfetBölgesi #deprem,1,"[""gıda-su""]","Şazibey Mahallesi, Kırıkhan, Hatay",8,3
+347,"Lütfen ulaşın Payas 5 kişi mahsur kaldı, vinç lazım #AfetBölgesi #deprem",1,"[""arama-kurtarma""]","Payas, Hatay",5,5
+348,Hatay bölgesine 5 tır su ve gıda yola çıktı 🙏,0,[],,,1
+349,"Erzin Ekinci mah. 7 yaralı var, çadır ve ilaç gerekiyor 🙏",1,"[""sağlık"", ""barınma""]","Ekinci Mahallesi, Erzin, Hatay",7,4
+350,Pazarcık diyaliz hastası 3 kişi var hastaneye ulaşamıyor yardım edin,1,"[""sağlık""]","Pazarcık, Kahramanmaraş",3,4
+351,Atatürk mah. Nurhak/Kahramanmaraş üç kişi aç kaldı erzak gönderin #AfetBölgesi #deprem,1,"[""gıda-su""]","Atatürk Mahallesi, Nurhak, Kahramanmaraş",3,3
+352,Reyhanlı Atatürk mh. 3 kişi soğuktan donuyor battaniye ve çadır gerekli #AfetBölgesi #deprem,1,"[""barınma""]","Atatürk Mahallesi, Reyhanlı, Hatay",3,2
+353,Pazarcık Gazi Mahallesi beş aileye ısıtıcı ve battaniye lazım,1,"[""barınma""]","Gazi Mahallesi, Pazarcık, Kahramanmaraş",5,2
+354,"Hatay halkına geçmiş olsun, yaralılara acil şifalar",0,[],,,1
+355,Hatay için battaniye toplama merkezi belediye binasında #deprem,0,[],,,1
+356,"Afşin ilçesine çadırlar ulaştırıldı, teşekkürler",0,[],,,1
+357,Hatay için battaniye toplama merkezi belediye binasında #deprem,0,[],,,1
+358,Düziçi 2 aile açıkta kaldı çadır lazım ulaşabilecek olan Elif Aydın 0546 336 70 94 #AfetBölgesi #deprem,1,"[""barınma""]","Düziçi, Osmaniye",2,2
+359,Kahramanmaraş Elbistan bebek maması ve su ihtiyacı var 3 aile 🙏,1,"[""gıda-su""]","Elbistan, Kahramanmaraş",3,3
+360,Payas Bahçelievler mah. 4 aileye ısıtıcı ve battaniye lazım #AfetBölgesi #deprem,1,"[""barınma""]","Bahçelievler Mahallesi, Payas, Hatay",4,2
+361,"Battalgazi ilçesine çadırlar ulaştırıldı, teşekkürler 🙏",0,[],,,1
+362,Kahramanmaraş bölgesine 5 tır su ve gıda yola çıktı !!!,0,[],,,1
+363,"Malatya Battalgazi Odabaşı Mah. 3 kişi enkaz altında, su lazım https://t.co/x1y2z3",1,"[""arama-kurtarma"", ""gıda-su""]","Odabaşı Mahallesi, Battalgazi, Malatya",3,5
+364,"Yavuz Selim mh. Besni/Adıyaman iki kişi enkaz altında, su lazım #deprem",1,"[""arama-kurtarma"", ""gıda-su""]","Yavuz Selim Mahallesi, Besni, Adıyaman",2,5
+365,İslahiye Kurtuluş mah. bebek maması ve su ihtiyacı var 5 aile ulaşabilecek olan Ayşe Demir 0549 288 66 34,1,"[""gıda-su""]","Kurtuluş Mahallesi, İslahiye, Gaziantep",5,3
+366,Kızılay Kahramanmaraş bölgesine sahra hastanesi kurdu https://t.co/x1y2z3,0,[],,,1
+367,Onikişubat Esentepe Mahallesi beş aile açıkta kaldı çadır lazım ulaşabilecek olan Mehmet Kaya 0558 228 34 59 #AfetBölgesi #deprem,1,"[""barınma""]","Esentepe Mahallesi, Onikişubat, Kahramanmaraş",5,2
+368,"Göksun bölgesinde enkazdan 3 kişi kurtarıldı, emeği geçen herkese teşekkür ederiz #deprem",0,[],,,1
+369,"Duyalım! Yavuz Selim Mahallesi Gölbaşı/Adıyaman 12 kişi enkaz altında, su lazım",1,"[""arama-kurtarma"", ""gıda-su""]","Yavuz Selim Mahallesi, Gölbaşı, Adıyaman",12,5
+370,"Yeşilyurt ilçesine çadırlar ulaştırıldı, teşekkürler 😢🙏",0,[],,,1
+371,Şehitkamil Akevler mah. 12 aile açıkta kaldı çadır lazım ulaşabilecek olan Mustafa Şahin 0542 388 42 46 https://t.co/x1y2z3,1,"[""barınma""]","Akevler Mahallesi, Şehitkamil, Gaziantep",12,2
+372,"Gönüllü olarak Kahramanmaraş bölgesine gidiyoruz, haber vereceğiz https://t.co/x1y2z3",0,[],,,1
+373,AFAD açıklama yaptı: Hatay merkezli 7.7 büyüklüğünde deprem 🙏,0,[],,,1
+374,"Kumlu ilçesine çadırlar ulaştırıldı, teşekkürler 😢🙏",0,[],,,1
+375,Hatay Arsuz Fatih mah. 5 kişi açıkta kaldı çadır ve su lazım 😢🙏,1,"[""gıda-su"", ""barınma""]","Fatih Mahallesi, Arsuz, Hatay",5,3
+376,Hatay için battaniye toplama merkezi belediye binasında !!!,0,[],,,1
+377,"Hayvan dostlarımızı da unutmayalım, mama bağışı yapabilirsiniz",0,[],,,1
+378,"Hayvan dostlarımızı da unutmayalım, mama bağışı yapabilirsiniz https://t.co/x1y2z3",0,[],,,1
+379,"Lütfen ulaşın Hatay Defne Ekinci mah. 2 kişi mahsur kaldı, vinç lazım ulaşabilecek olan Zeynep Çelik 0540 989 56 52 !!!",1,"[""arama-kurtarma""]","Ekinci Mahallesi, Defne, Hatay",2,5
+380,Doğanşehir'de 5 kişi enkaz altında iş makinesi gerekiyor lütfen yardım !!!,1,"[""arama-kurtarma""]","Doğanşehir, Malatya",5,5
+381,Armutlu mh. Doğanşehir/Malatya 7 kişiyiz içme suyu kalmadı yardım ulaşabilecek olan Mehmet Kaya 0538 836 75 11 #AfetBölgesi #deprem,1,"[""gıda-su""]","Armutlu Mahallesi, Doğanşehir, Malatya",7,3
+382,Hatay Dörtyol Kurtuluş mah. iki kişi kalacak yer yok konteyner ihtiyacı var 🙏,1,"[""barınma""]","Kurtuluş Mahallesi, Dörtyol, Hatay",2,2
+383,"Hayvan dostlarımızı da unutmayalım, mama bağışı yapabilirsiniz #AfetBölgesi #deprem",0,[],,,1
+384,Hatay Yayladağı Yavuz Selim mah. 7 kişi var su ve gıda lazım,1,"[""gıda-su""]","Yavuz Selim Mahallesi, Yayladağı, Hatay",7,3
+385,Odabaşı mh. Hassa/Hatay beş kişi enkaz altında iş makinesi gerekiyor lütfen yardım !!!,1,"[""arama-kurtarma""]","Odabaşı Mahallesi, Hassa, Hatay",5,5
+386,Nurhak Esentepe Mahallesi 10 kişi aç kaldı erzak gönderin,1,"[""gıda-su""]","Esentepe Mahallesi, Nurhak, Kahramanmaraş",10,3
+387,"Çadır kampanyamıza bağış yapabilirsiniz, link profilde 🙏",0,[],,,1
+388,Kahramanmaraş Dulkadiroğlu Esentepe Mah. insülin ihtiyacı var üç kişi şeker hastası acil ulaşabilecek olan Ayşe Demir 0551 620 29 61 #AfetBölgesi #deprem,1,"[""sağlık""]","Esentepe Mahallesi, Dulkadiroğlu, Kahramanmaraş",3,4
+389,ACİL!!! Hatay Erzin Şazibey Mah. 3 kişi enkaz altında ses geliyor https://t.co/x1y2z3,1,"[""arama-kurtarma""]","Şazibey Mahallesi, Erzin, Hatay",3,5
+390,AFAD açıklama yaptı: Gaziantep merkezli 7.7 büyüklüğünde deprem 😢🙏,0,[],,,1
+391,Bahçelievler mh. Nurhak/Kahramanmaraş bebek maması ve su ihtiyacı var 4 aile ulaşabilecek olan Mustafa Şahin 0553 193 27 44,1,"[""gıda-su""]","Bahçelievler Mahallesi, Nurhak, Kahramanmaraş",4,3
+392,Arsuz'de üç kişi aç kaldı erzak gönderin,1,"[""gıda-su""]","Arsuz, Hatay",3,3
+393,Defne'de beş kişi enkaz altında iş makinesi gerekiyor lütfen yardım 🙏,1,"[""arama-kurtarma""]","Defne, Hatay",5,5
+394,"Lütfen ulaşın Adıyaman Besni Saraykent Mahallesi 3 kişi mahsur kaldı, vinç lazım 🙏",1,"[""arama-kurtarma""]","Saraykent Mahallesi, Besni, Adıyaman",3,5
+395,Battalgazi insülin ihtiyacı var 4 kişi şeker hastası acil !!!,1,"[""sağlık""]","Battalgazi, Malatya",4,4
+396,Şehitkamil Kurtuluş Mah. 10 kişi soğuktan donuyor battaniye ve çadır gerekli #deprem,1,"[""barınma""]","Kurtuluş Mahallesi, Şehitkamil, Gaziantep",10,2
+397,Şazibey Mah. Altınözü/Hatay 2 kişi yaralı doktor ve ilaç lazım ulaşabilecek olan Mehmet Kaya 0536 100 53 85,1,"[""sağlık""]","Şazibey Mahallesi, Altınözü, Hatay",2,4
+398,Onikişubat Bahçelievler Mahallesi beş kişi yaralı doktor ve ilaç lazım,1,"[""sağlık""]","Bahçelievler Mahallesi, Onikişubat, Kahramanmaraş",5,4
+399,Gaziantep Şahinbey insülin ihtiyacı var iki kişi şeker hastası acil 😢🙏,1,"[""sağlık""]","Şahinbey, Gaziantep",2,4
+400,"Hayvan dostlarımızı da unutmayalım, mama bağışı yapabilirsiniz https://t.co/x1y2z3",0,[],,,1
+401,Gaziantep Şehitkamil 5 kişi var su ve gıda lazım ulaşabilecek olan Elif Aydın 0558 711 68 76 !!!,1,"[""gıda-su""]","Şehitkamil, Gaziantep",5,3
+402,Gaziantep Nurdağı 6 aileye ısıtıcı ve battaniye lazım 😢🙏,1,"[""barınma""]","Nurdağı, Gaziantep",6,2
+403,Battalgazi beş kişi soğuktan donuyor battaniye ve çadır gerekli 😢🙏,1,"[""barınma""]","Battalgazi, Malatya",5,2
+404,Bahçelievler Mahallesi Afşin/Kahramanmaraş bebek maması ve su ihtiyacı var 12 aile #AfetBölgesi #deprem,1,"[""gıda-su""]","Bahçelievler Mahallesi, Afşin, Kahramanmaraş",12,3
+405,Yeşilyurt üç kişi kalacak yer yok konteyner ihtiyacı var ulaşabilecek olan Elif Aydın 0557 521 28 67,1,"[""barınma""]","Yeşilyurt, Malatya",3,2
+406,İslahiye Barbaros Mahallesi insülin ihtiyacı var 12 kişi şeker hastası acil ulaşabilecek olan Ayşe Demir 0541 809 29 13 #deprem,1,"[""sağlık""]","Barbaros Mahallesi, İslahiye, Gaziantep",12,4
+407,"Hayvan dostlarımızı da unutmayalım, mama bağışı yapabilirsiniz #AfetBölgesi #deprem",0,[],,,1
+408,Yavuz Selim mah. Yeşilyurt/Malatya 12 kişi açıkta kaldı çadır ve su lazım,1,"[""gıda-su"", ""barınma""]","Yavuz Selim Mahallesi, Yeşilyurt, Malatya",12,3
+409,Doğanşehir 5 kişi enkaz altında yaralılar var ambulans lazım #AfetBölgesi #deprem,1,"[""arama-kurtarma"", ""sağlık""]","Doğanşehir, Malatya",5,5
+410,Yayladağı Hürriyet mah. 6 kişi enkaz altında iş makinesi gerekiyor lütfen yardım ulaşabilecek olan Zeynep Çelik 0538 248 79 90 #deprem,1,"[""arama-kurtarma""]","Hürriyet Mahallesi, Yayladağı, Hatay",6,5
+411,"Adıyaman halkına geçmiş olsun, yaralılara acil şifalar https://t.co/x1y2z3",0,[],,,1
+412,İslahiye Saraykent Mahallesi 3 kişi soğuktan donuyor battaniye ve çadır gerekli ulaşabilecek olan Elif Aydın 0544 636 89 29 🙏,1,"[""barınma""]","Saraykent Mahallesi, İslahiye, Gaziantep",3,2
+413,İskenderun'de diyaliz hastası 6 kişi var hastaneye ulaşamıyor yardım edin,1,"[""sağlık""]","İskenderun, Hatay",6,4
+414,"Hatay halkına geçmiş olsun, yaralılara acil şifalar",0,[],,,1
+415,İskenderun Yavuz Selim Mahallesi 8 kişi soğuktan donuyor battaniye ve çadır gerekli https://t.co/x1y2z3,1,"[""barınma""]","Yavuz Selim Mahallesi, İskenderun, Hatay",8,2
+416,"Kırıkhan Haraparası Mahallesi 5 kişi enkaz altında, su lazım #deprem",1,"[""arama-kurtarma"", ""gıda-su""]","Haraparası Mahallesi, Kırıkhan, Hatay",5,5
+417,"Hayvan dostlarımızı da unutmayalım, mama bağışı yapabilirsiniz 🙏",0,[],,,1
+418,ACİL!!! Hatay Defne Esentepe mah. 2 kişi enkaz altında ses geliyor https://t.co/x1y2z3,1,"[""arama-kurtarma""]","Esentepe Mahallesi, Defne, Hatay",2,5
+419,Hatay için battaniye toplama merkezi belediye binasında !!!,0,[],,,1
+420,Duyalım! Atatürk Mah. Battalgazi/Malatya binada 4 kişi göçük altında kaldı kurtarma ekibi lazım 😢🙏,1,"[""arama-kurtarma""]","Atatürk Mahallesi, Battalgazi, Malatya",4,5
+421,Hürriyet mh. Arsuz/Hatay diyaliz hastası 10 kişi var hastaneye ulaşamıyor yardım edin ulaşabilecek olan Ali Yılmaz 0542 194 31 78 #deprem,1,"[""sağlık""]","Hürriyet Mahallesi, Arsuz, Hatay",10,4
+422,Besni İstiklal mah. iki aile açıkta kaldı çadır lazım 🙏,1,"[""barınma""]","İstiklal Mahallesi, Besni, Adıyaman",2,2
+423,ACİL!!! Kahramanmaraş Afşin Armutlu mh. 7 kişi enkaz altında ses geliyor #AfetBölgesi #deprem,1,"[""arama-kurtarma""]","Armutlu Mahallesi, Afşin, Kahramanmaraş",7,5
+424,Malatya için battaniye toplama merkezi belediye binasında https://t.co/x1y2z3,0,[],,,1
+425,Hatay için battaniye toplama merkezi belediye binasında,0,[],,,1
+426,Duyalım! Kahramanmaraş Afşin Hürriyet mah. diyaliz hastası iki kişi var hastaneye ulaşamıyor yardım edin 😢🙏,1,"[""sağlık""]","Hürriyet Mahallesi, Afşin, Kahramanmaraş",2,4
+427,ACİL!!! Yeşilyurt Kurtuluş Mah. 4 kişi enkaz altında ses geliyor,1,"[""arama-kurtarma""]","Kurtuluş Mahallesi, Yeşilyurt, Malatya",4,5
+428,"Reyhanlı bölgesinde enkazdan 3 kişi kurtarıldı, emeği geçen herkese teşekkür ederiz #AfetBölgesi #deprem",0,[],,,1
+429,"Altınözü Yenişehir Mahallesi 10 kişi enkaz altında, su lazım 😢🙏",1,"[""arama-kurtarma"", ""gıda-su""]","Yenişehir Mahallesi, Altınözü, Hatay",10,5
+430,Gaziantep için battaniye toplama merkezi belediye binasında #deprem,0,[],,,1
+431,Armutlu mh. Elbistan/Kahramanmaraş bebek maması ve su ihtiyacı var beş aile,1,"[""gıda-su""]","Armutlu Mahallesi, Elbistan, Kahramanmaraş",5,3
+432,Yayladağı Saraykent mh. 8 kişi var su ve gıda lazım ulaşabilecek olan Elif Aydın 0541 222 16 16 https://t.co/x1y2z3,1,"[""gıda-su""]","Saraykent Mahallesi, Yayladağı, Hatay",8,3
+433,Kızılay Hatay bölgesine sahra hastanesi kurdu,0,[],,,1
+434,Yayladağı'da beş kişi kalacak yer yok konteyner ihtiyacı var,1,"[""barınma""]","Yayladağı, Hatay",5,2
+435,Odabaşı Mahallesi İskenderun/Hatay üç kişi enkaz altında yaralılar var ambulans lazım,1,"[""arama-kurtarma"", ""sağlık""]","Odabaşı Mahallesi, İskenderun, Hatay",3,5
+436,"Afşin bölgesinde enkazdan 3 kişi kurtarıldı, emeği geçen herkese teşekkür ederiz #AfetBölgesi #deprem",0,[],,,1
+437,Payas'de 4 kişi açıkta kaldı çadır ve su lazım 🙏,1,"[""gıda-su"", ""barınma""]","Payas, Hatay",4,3
+438,Hatay bölgesine 5 tır su ve gıda yola çıktı https://t.co/x1y2z3,0,[],,,1
+439,Nurdağı'da binada 5 kişi göçük altında kaldı kurtarma ekibi lazım #deprem,1,"[""arama-kurtarma""]","Nurdağı, Gaziantep",5,5
+440,Payas'de binada 7 kişi göçük altında kaldı kurtarma ekibi lazım,1,"[""arama-kurtarma""]","Payas, Hatay",7,5
+441,Kahramanmaraş için battaniye toplama merkezi belediye binasında,0,[],,,1
+442,"Lütfen ulaşın İslahiye Bahçelievler Mahallesi 5 kişi mahsur kaldı, vinç lazım #deprem",1,"[""arama-kurtarma""]","Bahçelievler Mahallesi, İslahiye, Gaziantep",5,5
+443,Adıyaman Besni Armutlu mh. 2 kişi var su ve gıda lazım ulaşabilecek olan Zeynep Çelik 0540 799 48 67 #AfetBölgesi #deprem,1,"[""gıda-su""]","Armutlu Mahallesi, Besni, Adıyaman",2,3
+444,Kahramanmaraş Dulkadiroğlu Akevler Mah. insülin ihtiyacı var beş kişi şeker hastası acil ulaşabilecek olan Mustafa Şahin 0549 357 77 68 #deprem,1,"[""sağlık""]","Akevler Mahallesi, Dulkadiroğlu, Kahramanmaraş",5,4
+445,Hatay Kırıkhan Odabaşı Mah. 3 kişi aç kaldı erzak gönderin,1,"[""gıda-su""]","Odabaşı Mahallesi, Kırıkhan, Hatay",3,3
+446,Yenişehir Mah. Dörtyol/Hatay diyaliz hastası üç kişi var hastaneye ulaşamıyor yardım edin,1,"[""sağlık""]","Yenişehir Mahallesi, Dörtyol, Hatay",3,4
+447,Kızılay Osmaniye bölgesine sahra hastanesi kurdu https://t.co/x1y2z3,0,[],,,1
+448,Hatay Hassa Akevler Mahallesi 6 kişi var su ve gıda lazım 😢🙏,1,"[""gıda-su""]","Akevler Mahallesi, Hassa, Hatay",6,3
+449,Kızılay Adıyaman bölgesine sahra hastanesi kurdu #deprem,0,[],,,1
+450,Hatay Reyhanlı Kurtuluş mh. 10 aileye ısıtıcı ve battaniye lazım,1,"[""barınma""]","Kurtuluş Mahallesi, Reyhanlı, Hatay",10,2
+451,AFAD açıklama yaptı: Hatay merkezli 7.7 büyüklüğünde deprem #deprem,0,[],,,1
+452,Reyhanlı Ekinci mh. 6 kişi yaralı doktor ve ilaç lazım 😢🙏,1,"[""sağlık""]","Ekinci Mahallesi, Reyhanlı, Hatay",6,4
+453,Battalgazi Hürriyet mh. üç kişi var su ve gıda lazım ulaşabilecek olan Elif Aydın 0538 829 76 51,1,"[""gıda-su""]","Hürriyet Mahallesi, Battalgazi, Malatya",3,3
+454,Hassa'da 2 aileye ısıtıcı ve battaniye lazım https://t.co/x1y2z3,1,"[""barınma""]","Hassa, Hatay",2,2
+455,Hürriyet mh. Şehitkamil/Gaziantep 3 kişi enkaz altında yaralılar var ambulans lazım #AfetBölgesi #deprem,1,"[""arama-kurtarma"", ""sağlık""]","Hürriyet Mahallesi, Şehitkamil, Gaziantep",3,5
+456,Adıyaman için battaniye toplama merkezi belediye binasında !!!,0,[],,,1
+457,"Lütfen ulaşın Göksun Odabaşı Mahallesi 2 kişi mahsur kaldı, vinç lazım 🙏",1,"[""arama-kurtarma""]","Odabaşı Mahallesi, Göksun, Kahramanmaraş",2,5
+458,Atatürk mh. Nurhak/Kahramanmaraş bebek maması ve su ihtiyacı var 8 aile !!!,1,"[""gıda-su""]","Atatürk Mahallesi, Nurhak, Kahramanmaraş",8,3
+459,Hatay bölgesine 5 tır su ve gıda yola çıktı,0,[],,,1
+460,"Lütfen ulaşın Dörtyol Yenişehir mah. 10 kişi mahsur kaldı, vinç lazım",1,"[""arama-kurtarma""]","Yenişehir Mahallesi, Dörtyol, Hatay",10,5
+461,Kırıkhan Akevler mh. bebek maması ve su ihtiyacı var 8 aile 😢🙏,1,"[""gıda-su""]","Akevler Mahallesi, Kırıkhan, Hatay",8,3
+462,Kahramanmaraş Pazarcık Armutlu Mah. 7 kişi enkaz altında iş makinesi gerekiyor lütfen yardım !!!,1,"[""arama-kurtarma""]","Armutlu Mahallesi, Pazarcık, Kahramanmaraş",7,5
+463,Armutlu mah. Erzin/Hatay 3 kişi enkaz altında yaralılar var ambulans lazım #deprem,1,"[""arama-kurtarma"", ""sağlık""]","Armutlu Mahallesi, Erzin, Hatay",3,5
+464,Kahta Gazi mh. üç kişi aç kaldı erzak gönderin #AfetBölgesi #deprem,1,"[""gıda-su""]","Gazi Mahallesi, Kahta, Adıyaman",3,3
+465,"Lütfen ulaşın Kahramanmaraş Afşin Kanatlı Mah. 4 kişi mahsur kaldı, vinç lazım 🙏",1,"[""arama-kurtarma""]","Kanatlı Mahallesi, Afşin, Kahramanmaraş",4,5
+466,Ekinci Mahallesi Altınözü/Hatay üç kişi soğuktan donuyor battaniye ve çadır gerekli #AfetBölgesi #deprem,1,"[""barınma""]","Ekinci Mahallesi, Altınözü, Hatay",3,2
+467,"Hayvan dostlarımızı da unutmayalım, mama bağışı yapabilirsiniz #deprem",0,[],,,1
+468,Hatay için dualarımız sizinle !!!,0,[],,,1
+469,"Hayvan dostlarımızı da unutmayalım, mama bağışı yapabilirsiniz 😢🙏",0,[],,,1
+470,Adıyaman Besni Ekinci mah. 2 kişi açıkta kaldı çadır ve su lazım,1,"[""gıda-su"", ""barınma""]","Ekinci Mahallesi, Besni, Adıyaman",2,3
+471,Armutlu mah. Battalgazi/Malatya binada üç kişi göçük altında kaldı kurtarma ekibi lazım 😢🙏,1,"[""arama-kurtarma""]","Armutlu Mahallesi, Battalgazi, Malatya",3,5
+472,"Duyalım! Yavuz Selim mh. Besni/Adıyaman iki kişi enkaz altında, su lazım #deprem",1,"[""arama-kurtarma"", ""gıda-su""]","Yavuz Selim Mahallesi, Besni, Adıyaman",2,5
+473,"Esentepe mh. Gölbaşı/Adıyaman 3 kişi enkaz altında, su lazım ulaşabilecek olan Ali Yılmaz 0531 237 35 27",1,"[""arama-kurtarma"", ""gıda-su""]","Esentepe Mahallesi, Gölbaşı, Adıyaman",3,5
+474,Hürriyet Mahallesi Altınözü/Hatay 2 kişiyiz içme suyu kalmadı yardım ulaşabilecek olan Mustafa Şahin 0552 465 26 68,1,"[""gıda-su""]","Hürriyet Mahallesi, Altınözü, Hatay",2,3
+475,Adıyaman Besni Armutlu mh. 3 kişi var su ve gıda lazım ulaşabilecek olan Mehmet Kaya 0556 290 46 71 😢🙏,1,"[""gıda-su""]","Armutlu Mahallesi, Besni, Adıyaman",3,3
+476,Adıyaman için dualarımız sizinle,0,[],,,1
+477,Afşin Şazibey mh. 2 kişi aç kaldı erzak gönderin 🙏,1,"[""gıda-su""]","Şazibey Mahallesi, Afşin, Kahramanmaraş",2,3
+478,Kahramanmaraş Afşin Hürriyet mah. diyaliz hastası iki kişi var hastaneye ulaşamıyor yardım edin 😢🙏,1,"[""sağlık""]","Hürriyet Mahallesi, Afşin, Kahramanmaraş",2,4
+479,Ekinci Mah. Antakya/Hatay 5 kişi açıkta kaldı çadır ve su lazım ulaşabilecek olan Mustafa Şahin 0547 213 79 19 🙏,1,"[""gıda-su"", ""barınma""]","Ekinci Mahallesi, Antakya, Hatay",5,3
+480,Kahramanmaraş Göksun 10 kişi enkaz altında iş makinesi gerekiyor lütfen yardım ulaşabilecek olan Ali Yılmaz 0548 142 18 77 !!!,1,"[""arama-kurtarma""]","Göksun, Kahramanmaraş",10,5
+481,"Hayvan dostlarımızı da unutmayalım, mama bağışı yapabilirsiniz 😢🙏",0,[],,,1
+482,Nurhak Akevler mh. 10 kişi var su ve gıda lazım,1,"[""gıda-su""]","Akevler Mahallesi, Nurhak, Kahramanmaraş",10,3
+483,Yeşilyurt Fatih mh. 5 kişi kalacak yer yok konteyner ihtiyacı var 🙏,1,"[""barınma""]","Fatih Mahallesi, Yeşilyurt, Malatya",5,2
+484,Kahramanmaraş Elbistan Odabaşı Mahallesi 5 kişi açıkta kaldı çadır ve su lazım #deprem,1,"[""gıda-su"", ""barınma""]","Odabaşı Mahallesi, Elbistan, Kahramanmaraş",5,3
+485,"Tüm deprem bölgesine geçmiş olsun, Allah yardımcımız olsun #AfetBölgesi #deprem",0,[],,,1
+486,Yenişehir Mahallesi Nurhak/Kahramanmaraş insülin ihtiyacı var 6 kişi şeker hastası acil #AfetBölgesi #deprem,1,"[""sağlık""]","Yenişehir Mahallesi, Nurhak, Kahramanmaraş",6,4
+487,"Nurdağı Akevler Mahallesi 4 yaralı var, çadır ve ilaç gerekiyor ulaşabilecek olan Elif Aydın 0532 207 19 85 https://t.co/x1y2z3",1,"[""sağlık"", ""barınma""]","Akevler Mahallesi, Nurdağı, Gaziantep",4,4
+488,"Hayvan dostlarımızı da unutmayalım, mama bağışı yapabilirsiniz #AfetBölgesi #deprem",0,[],,,1
+489,"Malatya halkına geçmiş olsun, yaralılara acil şifalar",0,[],,,1
+490,"Lütfen ulaşın Yeşilyurt 6 kişi mahsur kaldı, vinç lazım ulaşabilecek olan Ali Yılmaz 0542 657 34 86 #AfetBölgesi #deprem",1,"[""arama-kurtarma""]","Yeşilyurt, Malatya",6,5
+491,İstiklal Mahallesi Yeşilyurt/Malatya binada 3 kişi göçük altında kaldı kurtarma ekibi lazım !!!,1,"[""arama-kurtarma""]","İstiklal Mahallesi, Yeşilyurt, Malatya",3,5
+492,Gaziantep bölgesine 5 tır su ve gıda yola çıktı 😢🙏,0,[],,,1
+493,Erzin Atatürk mah. 2 aile açıkta kaldı çadır lazım,1,"[""barınma""]","Atatürk Mahallesi, Erzin, Hatay",2,2
+494,"Çadır kampanyamıza bağış yapabilirsiniz, link profilde",0,[],,,1
+495,Kumlu Saraykent Mahallesi 6 aileye ısıtıcı ve battaniye lazım ulaşabilecek olan Elif Aydın 0540 790 62 53,1,"[""barınma""]","Saraykent Mahallesi, Kumlu, Hatay",6,2
+496,RT Hatay Kırıkhan Odabaşı Mah. 3 kişi aç kaldı erzak gönderin,1,"[""gıda-su""]","Odabaşı Mahallesi, Kırıkhan, Hatay",3,3
+497,Adıyaman Gölbaşı diyaliz hastası üç kişi var hastaneye ulaşamıyor yardım edin ulaşabilecek olan Mustafa Şahin 0531 582 10 17,1,"[""sağlık""]","Gölbaşı, Adıyaman",3,4
+498,"Hatay halkına geçmiş olsun, yaralılara acil şifalar !!!",0,[],,,1
+499,Kızılay Hatay bölgesine sahra hastanesi kurdu !!!,0,[],,,1
+500,Pazarcık Kanatlı mah. iki aileye ısıtıcı ve battaniye lazım !!!,1,"[""barınma""]","Kanatlı Mahallesi, Pazarcık, Kahramanmaraş",2,2
