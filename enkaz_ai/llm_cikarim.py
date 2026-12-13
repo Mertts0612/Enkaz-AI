@@ -1,5 +1,6 @@
 import json
 import re
+import time
 
 from enkaz_ai import config
 from enkaz_ai.kural_cikarici import kural_ile_cikar
@@ -93,10 +94,12 @@ def dogrula(veri: dict):
 
 
 class BilgiCikarici:
-    def __init__(self, saglayici_adi: str = None, few_shot: bool = True, max_deneme: int = 3):
+    def __init__(self, saglayici_adi: str = None, few_shot: bool = True, max_deneme: int = 3,
+                 bekleme_suresi: float = 6):
         self.saglayici_adi = (saglayici_adi or config.LLM_SAGLAYICI).lower()
         self.few_shot = few_shot
         self.max_deneme = max_deneme
+        self.bekleme_suresi = bekleme_suresi
         self.saglayici = None if self.saglayici_adi == "kural" else saglayici_olustur(self.saglayici_adi)
 
     def cikar(self, temiz_mesaj: str) -> dict:
@@ -106,7 +109,7 @@ class BilgiCikarici:
 
         prompt = prompt_olustur(temiz_mesaj, few_shot=self.few_shot)
         son_hata = ""
-        for _ in range(self.max_deneme):
+        for deneme in range(self.max_deneme):
             try:
                 ham = self.saglayici.uret(SISTEM_MESAJI, prompt)
                 kayit, hatalar = dogrula(json_ayikla(ham))
@@ -115,6 +118,8 @@ class BilgiCikarici:
                 son_hata = "; ".join(hatalar)
             except (SaglayiciHatasi, ValueError) as hata:
                 son_hata = str(hata)
+            if deneme < self.max_deneme - 1:
+                time.sleep(self.bekleme_suresi * (deneme + 1))
 
         return {
             "yardim_talebi": None,

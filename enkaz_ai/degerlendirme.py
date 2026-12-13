@@ -1,4 +1,5 @@
 import json
+import time
 
 import pandas as pd
 from sklearn.feature_extraction.text import TfidfVectorizer
@@ -40,6 +41,8 @@ def llm_tahminleri(test: pd.DataFrame, saglayici: str, few_shot: bool, ilerleme=
     satirlar = []
     for i, metin in enumerate(test["metin"], start=1):
         satirlar.append(cikarici.cikar(on_isle(metin)))
+        if saglayici != "kural":
+            time.sleep(4.5)
         if ilerleme:
             ilerleme(i, len(test))
     return pd.DataFrame(satirlar, index=test.index)

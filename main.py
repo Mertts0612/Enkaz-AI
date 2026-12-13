@@ -55,7 +55,7 @@ def degerlendir(saglayici: str, adet: int):
     print(f"\n\nTest kümesi: {rapor['test_boyutu']} mesaj\n")
     print(sonuc_tablosu(rapor).to_string(index=False))
     for ad, m in rapor["siniflandirma"].items():
-        print(f"\n{ad} karmaşıklık matrisi [[TN, FP], [FN, TP]]: {m['karmasiklik_matrisi']}")
+        print(f"\n{ad} karmaşıklık matrisi [[TN, FP], [FN, TP]]: {m['karmasiklik_matrisi']} | elle incelenecek: {m.get('elle_incele', 0)}")
     print("\nBilgi çıkarım doğruluğu (yalnızca gerçek talepler):")
     print(pd.DataFrame(rapor["cikarim"]).T.to_string())
 
