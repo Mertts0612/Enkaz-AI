@@ -1,3 +1,5 @@
+import json
+
 SISTEM_MESAJI = (
     "Sen bir afet yardım talebi analiz asistanısın. Görevin, deprem sonrası sosyal medyada "
     "paylaşılan Türkçe mesajlardan yapılandırılmış bilgi çıkarmaktır. Yalnızca geçerli JSON döndür, "
@@ -45,6 +47,21 @@ ORNEKLER = [
         '"kisi_sayisi": null, "aciliyet": 1}',
     ),
 ]
+
+
+def rag_prompt_olustur(mesaj: str, getirilen: dict) -> str:
+    parcalar = [KURALLAR]
+    if getirilen["yonergeler"]:
+        parcalar.append("Bilgi tabanından getirilen ilgili yönergeler:")
+        for yonerge in getirilen["yonergeler"]:
+            parcalar.append(f"- {yonerge['baslik']}: {yonerge['metin']}")
+    if getirilen["ornekler"]:
+        parcalar.append("Veri setinden getirilen benzer etiketli örnekler:")
+        for ornek in getirilen["ornekler"]:
+            cikti = json.dumps(ornek["cikti"], ensure_ascii=False)
+            parcalar.append(f'Mesaj: "{ornek["mesaj"]}"\nÇıktı: {cikti}')
+    parcalar.append(f'Mesaj: "{mesaj}"\nÇıktı:')
+    return "\n\n".join(parcalar)
 
 
 def prompt_olustur(mesaj: str, few_shot: bool = True) -> str:

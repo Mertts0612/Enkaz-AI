@@ -1,6 +1,6 @@
 # Enkaz-AI
 
-Afet sonrası sosyal medyada paylaşılan Türkçe yardım mesajlarını okuyup bunları "hangi ihtiyaç, nerede, kaç kişi, ne kadar acil" sorularına cevap veren bir öncelik listesine ve haritaya dönüştüren bir Python projesi.
+Afet sonrası sosyal medyada paylaşılan Türkçe yardım mesajlarını okuyup "hangi ihtiyaç, nerede, kaç kişi, ne kadar acil" sorularına cevap veren bir öncelik listesine ve haritaya dönüştüren bir Python projesi.
 
 Deprem gibi bir afetten sonra yardım çağrıları binlerce mesajın arasında kaybolur. Aynı adres için onlarca kişi aynı mesajı paylaşır, mesajların çoğu da yardım talebi bile değildir (geçmiş olsun, bağış duyurusu, haber). Enkaz-AI bu mesajları ayıklar, her talebin ihtiyacını, konumunu, kişi sayısını ve aciliyetini çıkarır, tekrarları tek kayıtta toplar ve en acil olandan başlayarak sıralar. Sistem karar vermez, yardım ekiplerine karar verirken destek olacak bir liste üretir.
 
@@ -8,26 +8,34 @@ Python Programlama dersi dönem projesi olarak hazırlandı. Ders sorumlusu: Mur
 
 ## Nasıl çalışıyor
 
-Mesaj sırayla altı katmandan geçer, her katmanın çıktısı bir sonrakinin girdisidir.
+Mesaj sırayla altı katmandan geçer, her katmanın çıktısı bir sonrakinin girdisidir. Üçüncü katman RAG (retrieval-augmented generation) ile çalışır.
 
 1. Veri kaynağı: Mesajlar veri setinden, tek mesaj formundan ya da CSV dosyasından gelir ve hepsi aynı tabloya (`metin` sütunu) çevrilir.
 2. Ön işleme: Link, emoji, etiket ve tekrar eden noktalama silinir, `mah.` gibi kısaltmalar açılır, telefon numaraları ve isimler `[TELEFON]` ve `[İSİM]` ile değiştirilir. Böylece kişisel veri dışarıdaki bir LLM servisine gitmez.
-3. Bilgi çıkarımı: Temizlenen mesajdan LLM ile şu JSON çıkarılır: yardım talebi mi, ihtiyaç türü, konum, kişi sayısı, aciliyet. Gelen JSON şemaya göre doğrulanır, hatalıysa istek en fazla üç kez tekrarlanır, yine olmazsa kayıt "elle incelenmeli" olarak işaretlenir.
+3. Bilgi çıkarımı (RAG + LLM): Önce mesaja benzeyen yönergeler ve etiketli örnekler getirilir (aşağıda anlatılıyor), sonra bunlar prompt'a eklenip LLM'den şu JSON istenir: yardım talebi mi, ihtiyaç türü, konum, kişi sayısı, aciliyet. Gelen JSON şemaya göre doğrulanır, hatalıysa istek en fazla üç kez tekrarlanır, yine olmazsa kayıt "elle incelenmeli" olarak işaretlenir.
 4. Önceliklendirme: Aynı konum ve aynı ihtiyaca ait kayıtlar birleştirilir, kaç kez paylaşıldığı tutulur. Liste aciliyete, sonra paylaşım sayısına, sonra kişi sayısına göre sıralanır.
 5. Veri katmanı: Konumlar koordinata çevrilir, kayıtlar SQLite veritabanına yazılır, pandas ile özet raporlar çıkarılır.
 6. Sunum: Streamlit arayüzünde mesaj girişi, CSV yükleme, filtreler, Folium haritası ve indirilebilir öncelik listesi bulunur.
 
-Bunların yanında ayrı bir değerlendirme modülü var. Aynı test kümesini klasik bir modele (TF-IDF + Lojistik Regresyon) ve LLM'e verip precision, recall, F1 ve karmaşıklık matrisini karşılaştırır.
+Bunların yanında ayrı bir değerlendirme modülü var. Aynı test kümesini klasik bir modele (TF-IDF + Lojistik Regresyon) ve LLM'in üç farklı kullanımına (zero-shot, few-shot, RAG) verip precision, recall, F1 ve karmaşıklık matrisini karşılaştırır.
 
-Aciliyet ölçeği:
+## RAG katmanı
 
-- 5: enkaz altında kişi, hayati tehlike
-- 4: yaralı ya da acil sağlık ihtiyacı
-- 3: acil su ve gıda ihtiyacı
-- 2: barınma ihtiyacı
-- 1: genel bilgi ya da düşük öncelikli mesaj
+LLM'e her mesajda aynı sabit örnekleri vermek yerine, mesaja en çok benzeyen bilgiyi bulup prompt'a eklemek için iki ayrı kaynakta arama yapılır:
 
-İhtiyaç türleri: arama-kurtarma, gıda-su, barınma, sağlık. Bir mesaj birden fazla türe ait olabilir, aciliyet en yüksek türün puanıdır.
+- Bilgi tabanı (`enkaz_ai/bilgi_tabani.py`): Projenin kendi etiketleme kurallarını anlatan 11 kısa yönerge belgesi. Aciliyet ölçeği, her ihtiyaç türünün kapsamı, yardım talebi sayılmayan mesajlar, konum yazımı, kişi sayısının nasıl okunacağı, maskelenmiş veriler gibi konular var. Bu belgeler bu proje için yazıldı, AFAD ya da başka bir resmi kaynaktan alınmadı.
+- Etiketli örnekler (`data/ornek_mesajlar.csv`): Her mesaj için veri setindeki en benzer dört etiketli mesaj ve doğru çıktıları getirilir. Bu, her mesaj için ayrı seçilen bir few-shot örneği gibi çalışır.
+
+Arama `enkaz_ai/erisim.py` içinde yapılır. Belgeler ve mesajlar TF-IDF ile vektöre çevrilir (karakter n-gram, 3 ile 5 harf arası), benzerlik kosinüs benzerliğiyle ölçülür. Karakter n-gram seçildi çünkü Türkçe çekim ekleri yüzünden "Defne'de", "Defne'deki", "Defne" kelime bazlı aramada ayrı kelime sayılır, karakter bazlı aramada birbirine yakın çıkar.
+
+Getirilen yönergeler ve örnekler `promptlar.py` içindeki `rag_prompt_olustur` ile prompt'a eklenir. Arayüzdeki tek mesaj sekmesinde ve `python main.py mesaj` komutunda LLM'e hangi bilginin verildiği görülebilir.
+
+İki ayrıntı sonucun dürüst olması için önemli:
+
+- Değerlendirmede örnek dizini yalnızca eğitim bölümünden kurulur. Test mesajları ve cevapları aramaya girmez.
+- Aranan mesajın kendisi sonuçlardan çıkarılır, aksi halde cevap prompt'ta hazır görünürdü.
+
+RAG yalnızca LLM sağlayıcılarıyla çalışır. `kural` modunda kullanılmaz. `.env` içinde `RAG=0` yapılırsa kapatılır ve sistem eski sabit few-shot prompt'a döner.
 
 ## Kurulum
 
@@ -42,9 +50,11 @@ LLM kullanmak için `.env.example` dosyasının adını `.env` yapıp içine ana
 ```
 LLM_SAGLAYICI=gemini
 GEMINI_API_KEY=anahtarin
+GEMINI_MODEL=gemini-3.5-flash-lite
+RAG=1
 ```
 
-`LLM_SAGLAYICI` olarak `gemini`, `openai` veya `claude` seçilebilir (ilgili anahtar alanı da doldurulmalı). Hiçbir anahtar girilmezse varsayılan değer `kural` olur: bu modda LLM yerine anahtar kelime kurallarına dayanan yedek bir yöntem çalışır. Proje anahtarsız da denenebilir, ama asıl hedef LLM katmanıdır.
+`LLM_SAGLAYICI` olarak `gemini`, `openai` veya `claude` seçilebilir (ilgili anahtar alanı da doldurulmalı). Hiçbir anahtar girilmezse varsayılan değer `kural` olur: bu modda LLM yerine anahtar kelime kurallarına dayanan yedek bir yöntem çalışır. Proje anahtarsız da denenebilir, ama asıl hedef LLM ve RAG katmanıdır. `.env` dosyası `.gitignore` içindedir, anahtar GitHub'a gitmez.
 
 ## Kullanım
 
@@ -63,13 +73,44 @@ python main.py toplu --csv dosyam.csv
 python main.py degerlendir
 ```
 
-`toplu` komutu `data/` klasörüne üç çıktı yazar: `enkaz_ai.db` (SQLite), `oncelik_listesi.csv` ve `yardim_haritasi.html`. LLM ile çalıştırmak için komuta `--saglayici gemini` eklenir. API çağrısı kotaya girdiği için ilk denemede `--adet 20` ile az mesaj kullanmak iyi olur.
+`toplu` komutu `data/` klasörüne üç çıktı yazar: `enkaz_ai.db` (SQLite), `oncelik_listesi.csv` ve `yardim_haritasi.html`. LLM ile çalıştırmak için komutlara `--saglayici gemini` eklenir. API çağrısı kotaya girdiği için ilk denemede `--adet 20` ile az mesaj kullanmak iyi olur.
 
 Testler:
 
 ```
 pytest
 ```
+
+## Değerlendirme
+
+`python main.py degerlendir --saglayici gemini --adet 80` komutu veriden 80 mesaj seçer, %30'unu test kümesi yapar ve aynı mesajları şu yöntemlerle sınıflandırır:
+
+- TF-IDF + Lojistik Regresyon (klasik model, eğitim kümesiyle eğitilir)
+- LLM zero-shot (örneksiz prompt)
+- LLM few-shot (4 sabit örnekli prompt)
+- LLM + RAG (her mesaj için getirilen yönerge ve örneklerle prompt)
+
+Ücretsiz Gemini kotasında dakikadaki istek sayısı sınırlı olduğu için her çağrı arasında 4,5 saniye beklenir, bu yüzden komut birkaç dakika sürer. Hatalı gelen yanıtlar "elle incelenecek" sütununda ayrıca sayılır.
+
+`gemini-3.5-flash-lite` ile 24 mesajlık test kümesinde (9 yardım talebi olmayan, 15 yardım talebi) sonuçlar:
+
+| Yöntem | Precision | Recall | F1 |
+| --- | --- | --- | --- |
+| TF-IDF + Lojistik Regresyon | 1.0 | 1.0 | 1.0 |
+| Gemini zero-shot | 1.0 | 1.0 | 1.0 |
+| Gemini few-shot | 1.0 | 1.0 | 1.0 |
+| Gemini RAG | 1.0 | 1.0 | 1.0 |
+
+Bilgi çıkarım doğruluğu (yalnızca gerçek talepler):
+
+| Yöntem | Konum | Kişi sayısı | İhtiyaç türü | Aciliyet |
+| --- | --- | --- | --- | --- |
+| zero-shot | 1.0 | 0.867 | 0.933 | 1.0 |
+| few-shot | 1.0 | 1.0 | 1.0 | 1.0 |
+| RAG | 1.0 | 1.0 | 1.0 | 1.0 |
+
+Bu sayılar küçük ve sentetik bir veri üzerinde alındı, sonuç olarak değil eğilim olarak okunmalı. Zero-shot ile few-shot arasındaki fark kişi sayısında 2, ihtiyaç türünde 1 mesajdan geliyor. Sınıflandırmada üç yöntem de tavana yakın çıktığı için asıl ayrım bilgi çıkarımında görülüyor.
+RAG, zero-shot'a göre kişi sayısı ve ihtiyaç türünde farkı kapattı, few-shot ile aynı sonucu verdi. Test kümesi 24 mesaj ve veri sentetik olduğu için few-shot ile RAG arasında bir üstünlük iddia etmiyorum. Bu veride iki yöntem ayrışmadı.
 
 ## Dosya yapısı
 
@@ -81,7 +122,9 @@ Enkaz-AI/
 │   ├── config.py             Ayarlar, .env okuma
 │   ├── veri_kaynagi.py       Katman 1
 │   ├── on_isleme.py          Katman 2
-│   ├── promptlar.py          Prompt şablonu ve few-shot örnekleri
+│   ├── bilgi_tabani.py       RAG: yönerge belgeleri
+│   ├── erisim.py             RAG: TF-IDF ile arama
+│   ├── promptlar.py          Prompt şablonları (zero-shot, few-shot, RAG)
 │   ├── saglayicilar.py       Gemini, OpenAI, Claude bağlantıları
 │   ├── llm_cikarim.py        Katman 3: JSON çıkarımı ve doğrulama
 │   ├── kural_cikarici.py     LLM'siz yedek yöntem
@@ -100,11 +143,15 @@ Enkaz-AI/
 
 `data/ornek_mesajlar.csv` gerçek tweetlerden oluşmuyor. 500 mesajı (300'ü yardım talebi, 200'ü değil) `scripts/sentetik_veri_uret.py` ile şablonlardan ürettim. Amacı kodu geliştirmek ve test etmek. Mesajlar kuralların tahmin ettiği kalıplarla üretildiği için klasik model ve kural tabanlı yöntem bu veride neredeyse hatasız çalışıyor. Bu oranlar projenin gerçek başarısını göstermez.
 
-Gerçek bir veri setiyle denemek için CSV'de en az şu sütunlar olmalı: `metin` ve `yardim_talebi` (0 ya da 1). Bilgi çıkarımının doğruluğunu da ölçmek için elle etiketlenmiş `ihtiyac_turu`, `konum`, `kisi_sayisi` ve `aciliyet` sütunları eklenebilir. Dosya yolu `enkaz_ai/config.py` içindeki `ORNEK_VERI` ile değiştirilir.
+Gerçek bir veri setiyle denemek için CSV'de en az şu sütunlar olmalı: `metin` ve `yardim_talebi` (0 ya da 1). Bilgi çıkarımının doğruluğunu ve RAG'ın örnek dizinini beslemek için elle etiketlenmiş `ihtiyac_turu`, `konum`, `kisi_sayisi` ve `aciliyet` sütunları da gerekir. Dosya yolu `enkaz_ai/config.py` içindeki `ORNEK_VERI` ile değiştirilir.
 
 ## Sınırlar
 
+- Veri seti sentetik olduğu için RAG'ın getirdiği benzer örnekler çoğu zaman aynı şablondan üretilmiş mesajlar oluyor. Bu yüzden RAG ile few-shot arasında fark çıkmadı. Gerçek ve düzensiz mesajlarda RAG'ın katkısı farklı olabilir, bunu ölçmedim.
+- Arayüzde ve tek mesaj komutunda örnek dizini tüm veri setinden kurulur. Yalnızca değerlendirme modülü eğitim ve test ayrımına uyar.
+- Bilgi tabanı 11 kısa belgeden oluşuyor ve bu projenin kendi kurallarını anlatıyor, resmi bir afet yönergesi değil.
 - Konumlar çevrimdışı bir il ve ilçe tablosuyla koordinata çevriliyor. Mahalle için gerçek koordinat yok, ilçe koordinatına küçük bir kaydırma ekleniyor. `.env` içinde `ONLINE_GEOCODING=1` yapılırsa geopy ile gerçek arama denenir, ama saniyede bir istekle sınırlı olduğu için toplu işlemde yavaştır.
 - Maskeleme bilinen isim listesine ve "irtibat", "ulaşabilecek olan" gibi ifadelere dayanıyor. Listede olmayan bir isim maskelenmeyebilir.
-- Yedek kural yöntemi yazım hatası, argo ve dolaylı anlatımı yakalayamaz. Gerçek mesajlarda LLM katmanının farkının asıl orada görülmesi beklenir.
+- Yedek kural yöntemi yazım hatası, argo ve dolaylı anlatımı yakalayamaz.
+- Değerlendirme test kümesi küçük (24 mesaj), sonuçlar kesin ölçüm sayılmaz.
 - Kişi sayısı ve aciliyet mesajdaki ifadelerden çıkarılıyor, doğrulanmış bilgi değil. Sonuçlar karar vermek için değil, öncelik sırası önermek için kullanılmalı.

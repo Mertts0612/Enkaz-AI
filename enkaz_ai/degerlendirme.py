@@ -8,6 +8,7 @@ from sklearn.metrics import confusion_matrix, f1_score, precision_score, recall_
 from sklearn.model_selection import train_test_split
 from sklearn.pipeline import make_pipeline
 
+from enkaz_ai.erisim import erisim_olustur
 from enkaz_ai.llm_cikarim import BilgiCikarici
 from enkaz_ai.on_isleme import on_isle, turkce_kucuk
 
@@ -36,8 +37,9 @@ def metrikler(gercek, tahmin) -> dict:
     }
 
 
-def llm_tahminleri(test: pd.DataFrame, saglayici: str, few_shot: bool, ilerleme=None) -> pd.DataFrame:
-    cikarici = BilgiCikarici(saglayici, few_shot=few_shot)
+def llm_tahminleri(test: pd.DataFrame, saglayici: str, few_shot: bool, ilerleme=None,
+                   erisim=None) -> pd.DataFrame:
+    cikarici = BilgiCikarici(saglayici, few_shot=few_shot, rag=erisim is not None, erisim=erisim)
     satirlar = []
     for i, metin in enumerate(test["metin"], start=1):
         satirlar.append(cikarici.cikar(on_isle(metin)))
@@ -84,10 +86,12 @@ def karsilastir(df: pd.DataFrame, saglayici: str, ilerleme=None) -> dict:
         "TF-IDF + Lojistik Regresyon": metrikler(test["yardim_talebi"], model.predict(test["metin"]))
     }
     cikarim = {}
-    for ad, few_shot in [("zero-shot", False), ("few-shot", True)]:
-        if saglayici == "kural" and ad == "zero-shot":
+    erisim = erisim_olustur(egitim) if saglayici != "kural" else None
+    ayarlar = [("zero-shot", False, None), ("few-shot", True, None), ("RAG", False, erisim)]
+    for ad, few_shot, ayar_erisim in ayarlar:
+        if saglayici == "kural" and ad != "few-shot":
             continue
-        tahmin = llm_tahminleri(test, saglayici, few_shot, ilerleme)
+        tahmin = llm_tahminleri(test, saglayici, few_shot, ilerleme, ayar_erisim)
         talep_tahmini = tahmin["yardim_talebi"].fillna(False).astype(bool)
         etiket = f"{saglayici} ({ad})" if saglayici != "kural" else "Kural tabanlı (LLM yok)"
         sonuclar[etiket] = metrikler(test["yardim_talebi"], talep_tahmini)

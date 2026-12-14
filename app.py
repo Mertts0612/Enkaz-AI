@@ -78,8 +78,17 @@ with sekme_mesaj:
             st.code(temiz, language=None)
         with sag:
             st.markdown("**Katman 3 – Çıkarılan bilgi (JSON)**")
-            sonuc = cikarici_al(saglayici).cikar(temiz)
+            cikarici = cikarici_al(saglayici)
+            sonuc = cikarici.cikar(temiz)
             st.json(sonuc)
+            if cikarici.son_getirilen:
+                with st.expander("RAG: LLM'e verilen bilgi"):
+                    st.markdown("**Bilgi tabanından getirilen yönergeler**")
+                    for yonerge in cikarici.son_getirilen["yonergeler"]:
+                        st.write(f"{yonerge['baslik']} (benzerlik {yonerge['puan']:.2f})")
+                    st.markdown("**Veri setinden getirilen benzer örnekler**")
+                    for ornek in cikarici.son_getirilen["ornekler"]:
+                        st.write(f"{ornek['mesaj']} (benzerlik {ornek['puan']:.2f})")
         if sonuc.get("yardim_talebi"):
             isle_ve_kaydet(tekli_mesaj(metin), saglayici)
 

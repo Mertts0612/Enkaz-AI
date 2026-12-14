@@ -17,7 +17,17 @@ from enkaz_ai import veri_katmani
 def tek_mesaj(metin: str, saglayici: str):
     temiz = on_isle(metin)
     print("Temizlenmiş mesaj:", temiz)
-    print(json.dumps(BilgiCikarici(saglayici).cikar(temiz), ensure_ascii=False, indent=2))
+    cikarici = BilgiCikarici(saglayici)
+    sonuc = cikarici.cikar(temiz)
+    if cikarici.son_getirilen:
+        print("\nGetirilen yönergeler:")
+        for yonerge in cikarici.son_getirilen["yonergeler"]:
+            print(f"  - {yonerge['baslik']} (benzerlik {yonerge['puan']:.2f})")
+        print("Getirilen benzer örnekler:")
+        for ornek in cikarici.son_getirilen["ornekler"]:
+            print(f"  - {ornek['mesaj']} (benzerlik {ornek['puan']:.2f})")
+        print()
+    print(json.dumps(sonuc, ensure_ascii=False, indent=2))
 
 
 def toplu(yol, saglayici: str, adet: int):

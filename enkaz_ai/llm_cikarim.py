@@ -3,8 +3,9 @@ import re
 import time
 
 from enkaz_ai import config
+from enkaz_ai.erisim import varsayilan_erisim
 from enkaz_ai.kural_cikarici import kural_ile_cikar
-from enkaz_ai.promptlar import SISTEM_MESAJI, prompt_olustur
+from enkaz_ai.promptlar import SISTEM_MESAJI, prompt_olustur, rag_prompt_olustur
 from enkaz_ai.saglayicilar import SaglayiciHatasi, saglayici_olustur
 
 ALANLAR = ["yardim_talebi", "ihtiyac_turu", "konum", "kisi_sayisi", "aciliyet"]
@@ -95,19 +96,29 @@ def dogrula(veri: dict):
 
 class BilgiCikarici:
     def __init__(self, saglayici_adi: str = None, few_shot: bool = True, max_deneme: int = 3,
-                 bekleme_suresi: float = 6):
+                 bekleme_suresi: float = 6, rag: bool = None, erisim=None):
         self.saglayici_adi = (saglayici_adi or config.LLM_SAGLAYICI).lower()
         self.few_shot = few_shot
         self.max_deneme = max_deneme
         self.bekleme_suresi = bekleme_suresi
         self.saglayici = None if self.saglayici_adi == "kural" else saglayici_olustur(self.saglayici_adi)
+        rag_istendi = config.RAG_AKTIF if rag is None else rag
+        self.rag = rag_istendi and self.saglayici is not None
+        self.erisim = erisim
+        if self.rag and self.erisim is None:
+            self.erisim = varsayilan_erisim()
+        self.son_getirilen = None
 
     def cikar(self, temiz_mesaj: str) -> dict:
         if self.saglayici is None:
             kayit, _ = dogrula(kural_ile_cikar(temiz_mesaj))
             return {**kayit, "elle_incele": False, "hata": ""}
 
-        prompt = prompt_olustur(temiz_mesaj, few_shot=self.few_shot)
+        if self.rag:
+            self.son_getirilen = self.erisim.getir(temiz_mesaj)
+            prompt = rag_prompt_olustur(temiz_mesaj, self.son_getirilen)
+        else:
+            prompt = prompt_olustur(temiz_mesaj, few_shot=self.few_shot)
         son_hata = ""
         for deneme in range(self.max_deneme):
             try:

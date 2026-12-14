@@ -110,3 +110,42 @@ def test_llm_surekli_hatada_elle_incele():
     cikarici = BilgiCikarici("kural")
     cikarici.saglayici = SahteSaglayici(["hata"] * 3)
     assert cikarici.cikar("x")["elle_incele"] is True
+
+
+
+def test_erisim_ilgili_yonerge_getirir():
+    from enkaz_ai.erisim import varsayilan_erisim
+    getirilen = varsayilan_erisim().getir("insulin ilaç lazım yaralı var ambulans")
+    assert len(getirilen["yonergeler"]) > 0
+    assert len(getirilen["ornekler"]) > 0
+
+
+def test_erisim_sorgu_metnini_haric_tutar():
+    from enkaz_ai.erisim import varsayilan_erisim
+    erisim = varsayilan_erisim()
+    ilk = erisim.ornek_dizini.metinler[0]
+    getirilen = erisim.getir(ilk)
+    assert all(o["mesaj"] != ilk for o in getirilen["ornekler"])
+
+
+def test_rag_prompt_getirilen_bilgiyi_icerir():
+    from enkaz_ai.erisim import varsayilan_erisim
+    from enkaz_ai.promptlar import rag_prompt_olustur
+    mesaj = "defne 3 kişi enkaz altında"
+    prompt = rag_prompt_olustur(mesaj, varsayilan_erisim().getir(mesaj))
+    assert "Bilgi tabanından getirilen" in prompt
+    assert "benzer etiketli örnekler" in prompt
+    assert prompt.rstrip().endswith("Çıktı:")
+
+
+def test_rag_ile_llm_cikarimi():
+    from enkaz_ai.erisim import varsayilan_erisim
+    cikarici = BilgiCikarici("kural", bekleme_suresi=0)
+    cikarici.saglayici = SahteSaglayici(
+        ['{"yardim_talebi": true, "ihtiyac_turu": ["arama-kurtarma"], "konum": "Defne, Hatay", "kisi_sayisi": 3, "aciliyet": 5}']
+    )
+    cikarici.rag = True
+    cikarici.erisim = varsayilan_erisim()
+    sonuc = cikarici.cikar("defne 3 kişi enkaz altında")
+    assert sonuc["aciliyet"] == 5
+    assert cikarici.son_getirilen["yonergeler"]
