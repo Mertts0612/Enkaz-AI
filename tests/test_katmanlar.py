@@ -149,3 +149,44 @@ def test_rag_ile_llm_cikarimi():
     sonuc = cikarici.cikar("defne 3 kişi enkaz altında")
     assert sonuc["aciliyet"] == 5
     assert cikarici.son_getirilen["yonergeler"]
+
+def test_soyad_ve_listede_olmayan_ad_maskelenir():
+    assert on_isle("Ulaşın: Fatma Nur Kılıçarslan 0532-111-22-33") == "Ulaşın: [İSİM] [TELEFON]"
+    assert on_isle("teyzem Gülizar Ateş enkaz altında") == "teyzem [İSİM] enkaz altında"
+
+
+def test_farkli_yazimlar_tek_kayitta_birlesir():
+    from enkaz_ai.akis import tam_akis
+    mesajlar = [
+        "Antakya Odabaşı mah. 5 kişi enkaz altında",
+        "antakya odabası mahallesi 5 kisi enkazda",
+        "Hatay Antakya Odabaşı mahallesinde 5 kişi enkaz altında kaldı",
+        "Odabaşı Antakya 5 kişi enkaz altında acil!!",
+    ]
+    _, oncelik = tam_akis(pd.DataFrame({"metin": mesajlar}), BilgiCikarici("kural"))
+    assert len(oncelik) == 1 and oncelik.iloc[0]["tekrar_sayisi"] == 4
+
+
+def test_farkli_mahalleler_birlesmez():
+    from enkaz_ai.onceliklendirme import mukerrerleri_birlestir
+    ortak = {"temiz_metin": "x", "ihtiyac_turu": ["barınma"], "kisi_sayisi": 2, "aciliyet": 2}
+    df = pd.DataFrame([
+        {**ortak, "metin": "a", "konum": "Cebrail Mahallesi, Antakya, Hatay"},
+        {**ortak, "metin": "b", "konum": "Akasya Mahallesi, Antakya, Hatay"},
+        {**ortak, "metin": "c", "konum": "Antakya, Hatay"},
+    ])
+    sonuc = mukerrerleri_birlestir(df)
+    assert len(sonuc) == 3 and sonuc["olasi_tekrar"].sum() == 1
+
+
+def test_llm_kaydi_yazilir_ve_tekrar_kullanilir(tmp_path, monkeypatch):
+    from enkaz_ai import degerlendirme
+    yanit = '{"yardim_talebi": false, "ihtiyac_turu": [], "konum": null, "kisi_sayisi": null, "aciliyet": 1}'
+    sahte = SahteSaglayici([yanit])
+    monkeypatch.setattr("enkaz_ai.llm_cikarim.saglayici_olustur", lambda ad: sahte)
+    monkeypatch.setattr(degerlendirme.time, "sleep", lambda s: None)
+    test = pd.DataFrame({"metin": ["geçmiş olsun"]})
+    yol = tmp_path / "kayit.jsonl"
+    for _ in range(2):
+        degerlendirme.llm_tahminleri(test, "gemini", False, kayit_yolu=yol, yontem="zero-shot")
+    assert sahte.cagri == 1 and len(yol.read_text(encoding="utf-8").splitlines()) == 1

@@ -108,21 +108,26 @@ class BilgiCikarici:
         if self.rag and self.erisim is None:
             self.erisim = varsayilan_erisim()
         self.son_getirilen = None
+        self.son_yanitlar = []
+
+    def prompt_hazirla(self, temiz_mesaj: str) -> str:
+        if self.rag:
+            self.son_getirilen = self.erisim.getir(temiz_mesaj)
+            return rag_prompt_olustur(temiz_mesaj, self.son_getirilen)
+        return prompt_olustur(temiz_mesaj, few_shot=self.few_shot)
 
     def cikar(self, temiz_mesaj: str) -> dict:
         if self.saglayici is None:
             kayit, _ = dogrula(kural_ile_cikar(temiz_mesaj))
             return {**kayit, "elle_incele": False, "hata": ""}
 
-        if self.rag:
-            self.son_getirilen = self.erisim.getir(temiz_mesaj)
-            prompt = rag_prompt_olustur(temiz_mesaj, self.son_getirilen)
-        else:
-            prompt = prompt_olustur(temiz_mesaj, few_shot=self.few_shot)
+        prompt = self.prompt_hazirla(temiz_mesaj)
+        self.son_yanitlar = []
         son_hata = ""
         for deneme in range(self.max_deneme):
             try:
                 ham = self.saglayici.uret(SISTEM_MESAJI, prompt)
+                self.son_yanitlar.append(ham)
                 kayit, hatalar = dogrula(json_ayikla(ham))
                 if not hatalar:
                     return {**kayit, "elle_incele": False, "hata": ""}

@@ -1,5 +1,7 @@
 import re
 
+from enkaz_ai.konumlar import IL_KOORDINATLARI, ILCE_BILGISI
+
 URL_DESENI = re.compile(r"https?://\S+|www\.\S+")
 ETIKET_DESENI = re.compile(r"[#@]\w+")
 EMOJI_DESENI = re.compile(
@@ -43,13 +45,20 @@ ADRES_KELIMELERI = {
     "camii", "parkı", "hastanesi", "okulu", "ilkokulu", "lisesi",
 }
 
-ISIM_ANAHTAR_KELIMELERI = re.compile(
-    r"((?i:ulaşabilecek olan|ulaşılacak kişi|irtibat|iletişim))\s*:?\s*"
-    r"([A-ZÇĞİÖŞÜ][a-zçğıöşü]+(?:\s+[A-ZÇĞİÖŞÜ][a-zçğıöşü]+){0,2})"
-)
-BUYUK_HARFLI_IKILI = re.compile(
-    r"\b([A-ZÇĞİÖŞÜ][a-zçğıöşü]+)\s+([A-ZÇĞİÖŞÜ][a-zçğıöşü]+)\b"
-)
+BAGLAM_KELIMELERI = {
+    "ulaşın", "ulaşabilecek olan", "ulaşılacak kişi", "irtibat", "iletişim",
+    "annem", "babam", "anne", "baba", "kardeşim", "abim", "abimin", "ablam", "eşim", "oğlum",
+    "kızım", "teyzem", "halam", "amcam", "dayım", "dedem", "ninem", "anneannem",
+    "babaannem", "yengem", "kuzenim", "arkadaşım", "komşumuz", "yakınım", "hocam",
+}
+UNVANLAR = {"hanım", "bey", "teyze", "amca", "dede", "nine", "abla", "abi"}
+ISIM_OLMAYAN = {
+    "acil", "yardım", "lütfen", "enkaz", "göçük", "su", "çadır", "ambulans", "vinç",
+    "afad", "kızılay", "allah", "deprem", "adres", "telefon", "arayın", "ulaşın",
+    "irtibat", "iletişim", "teyzem", "annem", "babam", "kardeşim", "abim", "ablam",
+    "eşim", "oğlum", "kızım", "amcam", "dayım", "halam", "dedem", "arkadaşım",
+}
+KELIME_DESENI = re.compile(r"[^\W\d_]+")
 
 
 def turkce_kucuk(metin: str) -> str:
@@ -58,6 +67,13 @@ def turkce_kucuk(metin: str) -> str:
 
 def turkce_buyuk(metin: str) -> str:
     return metin.replace("i", "İ").replace("ı", "I").upper()
+
+
+YER_ADLARI = {turkce_kucuk(ad) for ad in [*ILCE_BILGISI, *IL_KOORDINATLARI]} | {"maraş", "antep", "urfa"}
+
+
+def sadelestir(metin: str) -> str:
+    return turkce_kucuk(metin).translate(str.maketrans("çğıöşüâî", "cgiosuai"))
 
 
 def metin_temizle(metin: str) -> str:
@@ -85,18 +101,68 @@ def bas_harf_duzelt(metin: str) -> str:
     return " ".join(kelimeler)
 
 
+def _buyuk_harfli(kelime: str) -> bool:
+    return kelime[0].isupper()
+
+
+def _isim_olabilir(kelime: str) -> bool:
+    kucuk = turkce_kucuk(kelime)
+    return (
+        _buyuk_harfli(kelime)
+        and kucuk not in ISIM_OLMAYAN
+        and kucuk not in ADRES_KELIMELERI
+        and kucuk not in UNVANLAR
+        and kucuk not in YER_ADLARI
+    )
+
+
+def _baglamdan_sonra(onceki: str) -> bool:
+    onceki = turkce_kucuk(onceki).rstrip(" :-,")
+    return any(re.search(rf"(?<!\w){re.escape(b)}$", onceki) for b in BAGLAM_KELIMELERI)
+
+
+def _isim_obekleri(metin: str):
+    obek = []
+    for eslesme in KELIME_DESENI.finditer(metin):
+        if obek and metin[obek[-1].end():eslesme.start()] != " ":
+            yield obek
+            obek = []
+        if _isim_olabilir(eslesme.group()):
+            obek.append(eslesme)
+        elif obek:
+            yield obek
+            obek = []
+    if obek:
+        yield obek
+
+
+def _adres_mi(metin: str, bitis: int) -> bool:
+    sonraki = re.match(r" ([^\W\d_]+)", metin[bitis:])
+    return bool(sonraki) and turkce_kucuk(sonraki.group(1)) in ADRES_KELIMELERI
+
+
+def _unvanli_mi(metin: str, bitis: int) -> bool:
+    sonraki = re.match(r" ([^\W\d_]+)", metin[bitis:])
+    return bool(sonraki) and turkce_kucuk(sonraki.group(1)) in UNVANLAR
+
+
+def isimleri_maskele(metin: str) -> str:
+    araliklar = []
+    for obek in _isim_obekleri(metin):
+        bas, bitis = obek[0].start(), obek[-1].end()
+        if _adres_mi(metin, bitis):
+            continue
+        bilinen = any(turkce_kucuk(k.group()) in YAYGIN_ISIMLER for k in obek)
+        if _baglamdan_sonra(metin[:bas]) or _unvanli_mi(metin, bitis) or (bilinen and len(obek) > 1):
+            araliklar.append((bas, bitis))
+    for bas, bitis in reversed(araliklar):
+        metin = metin[:bas] + "[İSİM]" + metin[bitis:]
+    return metin
+
+
 def kisisel_veri_maskele(metin: str) -> str:
     metin = TELEFON_DESENI.sub("[TELEFON]", metin)
-    metin = ISIM_ANAHTAR_KELIMELERI.sub(lambda m: f"{m.group(1)} [İSİM]", metin)
-
-    def ikili_degistir(eslesme):
-        if turkce_kucuk(eslesme.group(2)) in ADRES_KELIMELERI:
-            return eslesme.group(0)
-        if turkce_kucuk(eslesme.group(1)) in YAYGIN_ISIMLER:
-            return "[İSİM]"
-        return eslesme.group(0)
-
-    return BUYUK_HARFLI_IKILI.sub(ikili_degistir, metin)
+    return isimleri_maskele(metin)
 
 
 def on_isle(metin: str) -> str:

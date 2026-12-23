@@ -4,16 +4,16 @@ Afet sonrası sosyal medyada paylaşılan Türkçe yardım mesajlarını okuyup 
 
 Deprem gibi bir afetten sonra yardım çağrıları binlerce mesajın arasında kaybolur. Aynı adres için onlarca kişi aynı mesajı paylaşır, mesajların çoğu da yardım talebi bile değildir (geçmiş olsun, bağış duyurusu, haber). Enkaz-AI bu mesajları ayıklar, her talebin ihtiyacını, konumunu, kişi sayısını ve aciliyetini çıkarır, tekrarları tek kayıtta toplar ve en acil olandan başlayarak sıralar. Sistem karar vermez, yardım ekiplerine karar verirken destek olacak bir liste üretir.
 
-Python Programlama dersi dönem projesi olarak hazırlandı. Ders sorumlusu: Murat Topaloğlu. Hazırlayan: Mert Saka.
+BST207-209 Proje dersi kapsamında hazırlandı. Ders sorumlusu: Murat Topaloğlu. Hazırlayan: Mert Saka.
 
 ## Nasıl çalışıyor
 
 Mesaj sırayla altı katmandan geçer, her katmanın çıktısı bir sonrakinin girdisidir. Üçüncü katman RAG (retrieval-augmented generation) ile çalışır.
 
 1. Veri kaynağı: Mesajlar veri setinden, tek mesaj formundan ya da CSV dosyasından gelir ve hepsi aynı tabloya (`metin` sütunu) çevrilir.
-2. Ön işleme: Link, emoji, etiket ve tekrar eden noktalama silinir, `mah.` gibi kısaltmalar açılır, telefon numaraları ve isimler `[TELEFON]` ve `[İSİM]` ile değiştirilir. Böylece kişisel veri dışarıdaki bir LLM servisine gitmez.
+2. Ön işleme: Link, emoji, etiket ve tekrar eden noktalama silinir, `mah.` gibi kısaltmalar açılır, telefon numaraları ve isimler `[TELEFON]` ve `[İSİM]` ile değiştirilir. Amaç kişisel verinin dışarıdaki bir LLM servisine gitmemesidir; maskeleme kural tabanlıdır ve her adı yakalayamaz (bkz. Maskeleme ölçümü).
 3. Bilgi çıkarımı (RAG + LLM): Önce mesaja benzeyen yönergeler ve etiketli örnekler getirilir (aşağıda anlatılıyor), sonra bunlar prompt'a eklenip LLM'den şu JSON istenir: yardım talebi mi, ihtiyaç türü, konum, kişi sayısı, aciliyet. Gelen JSON şemaya göre doğrulanır, hatalıysa istek en fazla üç kez tekrarlanır, yine olmazsa kayıt "elle incelenmeli" olarak işaretlenir.
-4. Önceliklendirme: Aynı konum ve aynı ihtiyaca ait kayıtlar birleştirilir, kaç kez paylaşıldığı tutulur. Liste aciliyete, sonra paylaşım sayısına, sonra kişi sayısına göre sıralanır.
+4. Önceliklendirme: Konumlar normalleştirilir (küçük harf, Türkçe karakter ve `mah.` sadeleştirmesi); aynı konum ve ihtiyaca ait kayıtlar birleştirilir, kaç kez paylaşıldığı tutulur. Mahallesi belli olmayan ve hangi kayda ait olduğu anlaşılamayan talepler birleştirilmez, `olasi_tekrar` olarak işaretlenir. Liste aciliyete, sonra paylaşım sayısına, sonra kişi sayısına göre sıralanır.
 5. Veri katmanı: Konumlar koordinata çevrilir, kayıtlar SQLite veritabanına yazılır, pandas ile özet raporlar çıkarılır.
 6. Sunum: Streamlit arayüzünde mesaj girişi, CSV yükleme, filtreler, Folium haritası ve indirilebilir öncelik listesi bulunur.
 
@@ -112,6 +112,27 @@ Bilgi çıkarım doğruluğu (yalnızca gerçek talepler):
 Bu sayılar küçük ve sentetik bir veri üzerinde alındı, sonuç olarak değil eğilim olarak okunmalı. Zero-shot ile few-shot arasındaki fark kişi sayısında 2, ihtiyaç türünde 1 mesajdan geliyor. Sınıflandırmada üç yöntem de tavana yakın çıktığı için asıl ayrım bilgi çıkarımında görülüyor.
 RAG, zero-shot'a göre kişi sayısı ve ihtiyaç türünde farkı kapattı, few-shot ile aynı sonucu verdi. Test kümesi 24 mesaj ve veri sentetik olduğu için few-shot ile RAG arasında bir üstünlük iddia etmiyorum. Bu veride iki yöntem ayrışmadı.
 
+## Gerçek veriyle değerlendirme
+
+Ham veri `data/ham/` içine konur ve GitHub'a gönderilmez. Etiket dosyasına yalnızca maskelenmiş metin yazılır.
+
+```
+python scripts/etiketle.py --girdi data/ham/kaggle.csv --cikti data/gercek_etiketli.csv --adet 200
+python scripts/etiketle.py --girdi data/ham/kaggle.csv --cikti data/ikinci_etiket.csv --ayni data/gercek_etiketli.csv --adet 50
+python scripts/kappa.py data/gercek_etiketli.csv data/ikinci_etiket.csv
+python main.py degerlendir --saglayici gemini --veri data/gercek_etiketli.csv --test-orani 0.5
+```
+
+`degerlendir` komutu her LLM çağrısının maskelenmiş girdisini ve ham yanıtını `sonuclar/llm_*.jsonl` dosyasına, sonuç tablosunu `sonuclar/tablo_*.md` dosyasına yazar. Komut yarıda kalırsa tekrar çalıştırıldığında kayıtlı çağrılar yeniden yapılmaz.
+
+## Maskeleme ölçümü
+
+`python scripts/maskeleme_olc.py` komutu `data/maskeleme_testi.csv` üzerinde ölçüm yapar. 32 mesajdaki 46 ad/soyad parçasının 6'sı kaçıyor (%13). Test mesajları maskeleme kurallarıyla birlikte yazıldığı için bu oran iyimserdir.
+
+## Veri gizliliği
+
+Gemini API ek koşullarına göre ücretsiz katmanda gönderilen içerik ve yanıtlar Google ürünlerini geliştirmek için kullanılabilir ve insan incelemesinden geçebilir; Google bu katmana kişisel veri gönderilmemesini ister (https://ai.google.dev/gemini-api/terms). Maskeleme kusursuz olmadığı için gerçek kişilere ait mesajlar ücretsiz katmana gönderilmeden önce elle kontrol edilmelidir.
+
 ## Dosya yapısı
 
 ```
@@ -136,6 +157,10 @@ Enkaz-AI/
 │   └── degerlendirme.py      Değerlendirme modülü
 ├── data/ornek_mesajlar.csv   Örnek veri seti
 ├── scripts/sentetik_veri_uret.py
+├── scripts/etiketle.py       Elle etiketleme aracı
+├── scripts/kappa.py          Etiketleyici uyumu
+├── scripts/maskeleme_olc.py  Maskeleme ölçümü
+├── data/maskeleme_testi.csv  Maskeleme test seti
 └── tests/test_katmanlar.py
 ```
 
@@ -151,7 +176,7 @@ Gerçek bir veri setiyle denemek için CSV'de en az şu sütunlar olmalı: `meti
 - Arayüzde ve tek mesaj komutunda örnek dizini tüm veri setinden kurulur. Yalnızca değerlendirme modülü eğitim ve test ayrımına uyar.
 - Bilgi tabanı 11 kısa belgeden oluşuyor ve bu projenin kendi kurallarını anlatıyor, resmi bir afet yönergesi değil.
 - Konumlar çevrimdışı bir il ve ilçe tablosuyla koordinata çevriliyor. Mahalle için gerçek koordinat yok, ilçe koordinatına küçük bir kaydırma ekleniyor. `.env` içinde `ONLINE_GEOCODING=1` yapılırsa geopy ile gerçek arama denenir, ama saniyede bir istekle sınırlı olduğu için toplu işlemde yavaştır.
-- Maskeleme bilinen isim listesine ve "irtibat", "ulaşabilecek olan" gibi ifadelere dayanıyor. Listede olmayan bir isim maskelenmeyebilir.
+- Maskeleme bağlam sözcüklerine ("irtibat", "teyzem" gibi), unvanlara ("Hanım", "Amca") ve yardımcı isim listesine dayanıyor. Küçük harfle yazılan adlar ile bağlamsız ve listede olmayan adlar maskelenmeyebilir.
 - Yedek kural yöntemi yazım hatası, argo ve dolaylı anlatımı yakalayamaz.
 - Değerlendirme test kümesi küçük (24 mesaj), sonuçlar kesin ölçüm sayılmaz.
 - Kişi sayısı ve aciliyet mesajdaki ifadelerden çıkarılıyor, doğrulanmış bilgi değil. Sonuçlar karar vermek için değil, öncelik sırası önermek için kullanılmalı.

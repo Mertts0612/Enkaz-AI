@@ -30,7 +30,7 @@ class GeminiSaglayici(LLMSaglayici):
         govde = {
             "systemInstruction": {"parts": [{"text": sistem}]},
             "contents": [{"role": "user", "parts": [{"text": kullanici}]}],
-            "generationConfig": {"temperature": 0, "responseMimeType": "application/json"},
+            "generationConfig": {"temperature": config.SICAKLIK, "responseMimeType": "application/json"},
         }
         yanit = requests.post(url, params={"key": self.api_key}, json=govde, timeout=ZAMAN_ASIMI)
         if yanit.status_code != 200:
@@ -57,7 +57,7 @@ class OpenAISaglayici(LLMSaglayici):
             headers={"Authorization": f"Bearer {self.api_key}"},
             json={
                 "model": self.model,
-                "temperature": 0,
+                "temperature": config.SICAKLIK,
                 "response_format": {"type": "json_object"},
                 "messages": [
                     {"role": "system", "content": sistem},
@@ -91,7 +91,7 @@ class AnthropicSaglayici(LLMSaglayici):
             json={
                 "model": self.model,
                 "max_tokens": 400,
-                "temperature": 0,
+                "temperature": config.SICAKLIK,
                 "system": sistem,
                 "messages": [{"role": "user", "content": kullanici}],
             },

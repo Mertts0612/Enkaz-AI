@@ -20,6 +20,7 @@ OPENAI_MODEL = os.getenv("OPENAI_MODEL", "gpt-4o-mini")
 
 ANTHROPIC_API_KEY = os.getenv("ANTHROPIC_API_KEY", "")
 ANTHROPIC_MODEL = os.getenv("ANTHROPIC_MODEL", "claude-haiku-5-5")
+SICAKLIK = 0
 RAG_AKTIF = os.getenv("RAG", "1") == "1"
 ONLINE_GEOCODING = os.getenv("ONLINE_GEOCODING", "0") == "1"
 

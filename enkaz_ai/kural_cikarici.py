@@ -1,7 +1,7 @@
 import re
 
 from enkaz_ai.konumlar import IL_KOORDINATLARI, ILCE_BILGISI, MARAS_ESLERI
-from enkaz_ai.on_isleme import turkce_kucuk
+from enkaz_ai.on_isleme import sadelestir, turkce_kucuk
 
 IHTIYAC_KELIMELERI = {
     "arama-kurtarma": [
@@ -24,7 +24,7 @@ IHTIYAC_KELIMELERI = {
 
 TALEP_ISARETLERI = [
     r"lazım", r"gerek", r"acil", r"yardım", r"ulaşın", r"ulaşamıyor", r"bekliyor",
-    r"altında", r"ihtiya[çc]", r"\byok\b", r"gönderin", r"kalmadı", r"ses geliyor", r"mahsur",
+    r"altında", r"enkazda", r"ihtiya[çc]", r"\byok\b", r"gönderin", r"kalmadı", r"ses geliyor", r"mahsur",
     r"açıkta", r"donuyor", r"\bvar\b",
 ]
 
@@ -58,7 +58,13 @@ def mahalle_bul(metin: str):
     return " ".join(kelimeler) or None
 
 
+def _turkce_karaktersiz(metin: str) -> bool:
+    return not re.search("[çğöşü]", metin)
+
+
 def _herhangi(desenler, metin):
+    if _turkce_karaktersiz(metin):
+        desenler, metin = [sadelestir(d) for d in desenler], sadelestir(metin)
     return any(re.search(d, metin) for d in desenler)
 
 
@@ -73,28 +79,34 @@ def talep_mi(kucuk: str, ihtiyaclar: list) -> bool:
 
 
 def kisi_sayisi_bul(kucuk: str):
-    eslesme = KISI_DESENI.search(kucuk)
+    desen, sayilar = KISI_DESENI, SAYI_KELIMELERI
+    if _turkce_karaktersiz(kucuk):
+        desen = re.compile(sadelestir(KISI_DESENI.pattern))
+        sayilar = {sadelestir(ad): deger for ad, deger in SAYI_KELIMELERI.items()}
+        kucuk = sadelestir(kucuk)
+    eslesme = desen.search(kucuk)
     if not eslesme:
         return None
     deger = eslesme.group(1)
-    return int(deger) if deger.isdigit() else SAYI_KELIMELERI[deger]
+    return int(deger) if deger.isdigit() else sayilar[deger]
 
 
 def konum_bul(metin: str):
     kelimeler = [turkce_kucuk(k) for k in re.findall(r"[\wçğıöşüÇĞİÖŞÜ]+", metin)]
     ilce = il = None
+    kelimeler = [sadelestir(k) for k in kelimeler]
     for ad, (ilce_ili, _, _) in ILCE_BILGISI.items():
-        if any(k.startswith(turkce_kucuk(ad)) for k in kelimeler):
+        if any(k.startswith(sadelestir(ad)) for k in kelimeler):
             ilce, il = ad, ilce_ili
             break
     if il is None:
         for ad in IL_KOORDINATLARI:
-            if any(k.startswith(turkce_kucuk(ad)) for k in kelimeler):
+            if any(k.startswith(sadelestir(ad)) for k in kelimeler):
                 il = ad
                 break
     if il is None:
         for kisa, tam in MARAS_ESLERI.items():
-            if any(k.startswith(kisa) for k in kelimeler):
+            if any(k.startswith(sadelestir(kisa)) for k in kelimeler):
                 il = tam
                 break
     mahalle = mahalle_bul(metin)
