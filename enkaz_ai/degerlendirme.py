@@ -15,6 +15,7 @@ from enkaz_ai import config
 from enkaz_ai.erisim import erisim_olustur
 from enkaz_ai.llm_cikarim import BilgiCikarici
 from enkaz_ai.on_isleme import on_isle, turkce_kucuk
+from enkaz_ai.onceliklendirme import konum_coz
 
 
 def veriyi_bol(df: pd.DataFrame, test_orani=0.3, tohum=42):
@@ -146,6 +147,25 @@ def _ayni_konum(gercek, tahmin) -> bool:
     return g == t
 
 
+ACILIYET_PUANI = {"arama-kurtarma": 5, "sağlık": 4, "gıda-su": 3, "barınma": 2}
+
+
+def _konum_parcalari(konum) -> set:
+    if pd.isna(konum) or not konum:
+        return set()
+    mahalle, ilce, il, diger = konum_coz(konum)
+    diger = " ".join(k for k in diger.split() if k not in ("merkez", "ilcesi"))
+    ilce = ilce.replace(" ilcesi", "")
+    return {p for p in (mahalle, ilce, il, diger) if p}
+
+
+def _kurala_gore_aciliyet(satir) -> int:
+    turler = json.loads(satir["ihtiyac_turu"])
+    if turler == ["sağlık"] and int(satir["aciliyet"]) == 2:
+        return 2
+    return max((ACILIYET_PUANI[t] for t in turler), default=1)
+
+
 def cikarim_dogrulugu(test: pd.DataFrame, tahmin: pd.DataFrame) -> dict:
     talepler = test[test["yardim_talebi"] == 1]
     if talepler.empty:
@@ -159,9 +179,14 @@ def cikarim_dogrulugu(test: pd.DataFrame, tahmin: pd.DataFrame) -> dict:
         "konum_dogrulugu": round(
             sum(_ayni_konum(g, p) for g, p in zip(talepler["konum"], t["konum"])) / len(talepler), 3
         ),
-        "kisi_sayisi_dogrulugu": round((gercek_kisi == tahmin_kisi).mean(), 3),
+        "konum_dogrulugu_normalize": round(
+            sum(_konum_parcalari(g) == _konum_parcalari(p) for g, p in zip(talepler["konum"], t["konum"]))
+            / len(talepler), 3
+        ),
+        "kisi_sayisi_dogrulugu": round((gercek_kisi.fillna(-1) == tahmin_kisi.fillna(-1)).mean(), 3),
         "ihtiyac_turu_tam_eslesme": round((gercek_tur == tahmin_tur).mean(), 3),
         "aciliyet_dogrulugu": round((talepler["aciliyet"].astype(int) == t["aciliyet"]).mean(), 3),
+        "aciliyet_kurala_gore": round((talepler.apply(_kurala_gore_aciliyet, axis=1) == t["aciliyet"]).mean(), 3),
     }
 
 

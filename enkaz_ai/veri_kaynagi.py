@@ -4,7 +4,7 @@ import pandas as pd
 
 from enkaz_ai.config import ORNEK_VERI
 
-METIN_SUTUNU_ADAYLARI = ["metin", "text", "tweet", "content", "mesaj", "message"]
+METIN_SUTUNU_ADAYLARI = ["metin", "text", "tweet", "tweets", "content", "mesaj", "message"]
 
 
 def _metin_sutununu_bul(df: pd.DataFrame) -> str:
